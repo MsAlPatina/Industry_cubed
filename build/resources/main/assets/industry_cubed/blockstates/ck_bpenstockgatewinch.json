@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/ck_bpenstockgatewinch"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/ck_bpenstockgatewinch",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/ck_bpenstockgatewinch",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/ck_bpenstockgatewinch",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "industry_cubed:block/ck_bpenstockgatewinch",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "industry_cubed:block/ck_bpenstockgatewinch",
+      "x": 90
+    }
+  }
+}

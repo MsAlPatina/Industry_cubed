@@ -1,0 +1,12 @@
+{
+  "parent": "industry_cubed:custom/nsr",
+  "textures": {
+    "all": "industry_cubed:block/console1",
+    "particle": "industry_cubed:block/console1",
+    "0": "industry_cubed:block/console1",
+    "1": "industry_cubed:block/console2",
+    "2": "industry_cubed:block/console3",
+    "3": "industry_cubed:block/console4"
+  },
+  "render_type": "solid"
+}

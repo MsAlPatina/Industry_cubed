@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/casing_edge",
+  "textures": {
+    "all": "industry_cubed:block/casing",
+    "particle": "industry_cubed:block/casing",
+    "missing": "industry_cubed:block/casing"
+  },
+  "render_type": "translucent"
+}

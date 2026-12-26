@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/decorative_banister_stair",
+  "textures": {
+    "all": "industry_cubed:block/banister",
+    "particle": "industry_cubed:block/banister",
+    "0": "industry_cubed:block/banister"
+  },
+  "render_type": "solid"
+}

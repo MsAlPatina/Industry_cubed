@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "industry_cubed:block/freshplating"
+    },
+    "type=top": {
+      "model": "industry_cubed:block/freshplating_top"
+    },
+    "type=double": {
+      "model": "industry_cubed:block/freshplating_full"
+    }
+  }
+}

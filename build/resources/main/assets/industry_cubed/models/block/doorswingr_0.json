@@ -1,0 +1,11 @@
+{
+  "parent": "industry_cubed:custom/door_rs",
+  "textures": {
+    "all": "industry_cubed:block/4",
+    "particle": "industry_cubed:block/fence_6",
+    "0": "industry_cubed:block/textaure",
+    "1": "industry_cubed:block/texture1",
+    "2": "industry_cubed:block/window"
+  },
+  "render_type": "translucent"
+}

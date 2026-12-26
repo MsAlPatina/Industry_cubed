@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/public_safety_rail",
+  "textures": {
+    "all": "minecraft:block/blue_concrete",
+    "particle": "minecraft:block/blue_concrete",
+    "0": "minecraft:block/water_overlay"
+  },
+  "render_type": "solid"
+}

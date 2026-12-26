@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/label_sign"
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/label_sign"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/label_sign"
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/label_sign"
+    }
+  }
+}

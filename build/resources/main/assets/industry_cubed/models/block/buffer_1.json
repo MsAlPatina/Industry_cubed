@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/out",
+  "textures": {
+    "all": "minecraft:block/red_concrete",
+    "particle": "industry_cubed:block/air",
+    "missing": "minecraft:block/red_concrete"
+  },
+  "render_type": "translucent"
+}

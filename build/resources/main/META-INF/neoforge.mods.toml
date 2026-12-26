@@ -1,0 +1,82 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT License"
+
+[[mods]]
+modId="industry_cubed"
+version="1.0.0"
+displayName="Industry cubed"
+displayURL="https://mcreator.net"
+logoFile="logo.png"
+credits="Created using mod maker MCreator - https://mcreator.net/about"
+authors="Verdisquo97 and his plushie army"
+description="a very well thought out deco mod with a few functioning blocks and components."
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+
+# Start of user code block custom mixins
+# End of user code block custom mixins
+
+[[dependencies.industry_cubed]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.265,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.industry_cubed]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.industry_cubed]]
+    modId="create"
+    type="required"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.industry_cubed]]
+    modId="fcbridge_"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.industry_cubed]]
+    modId="nerdys_sky_renderer"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.industry_cubed]]
+    modId="drainwave_"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.industry_cubed]]
+    modId="wwpg_"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.industry_cubed]]
+    modId="create_"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.industry_cubed]]
+    modId="labelsign_"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

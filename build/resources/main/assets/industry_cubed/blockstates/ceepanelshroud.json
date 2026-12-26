@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "industry_cubed:block/ceepanelshroud",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "industry_cubed:block/ceepanelshroud"
+    },
+    "axis=z": {
+      "model": "industry_cubed:block/ceepanelshroud",
+      "x": 90
+    }
+  }
+}

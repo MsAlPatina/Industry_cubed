@@ -1,0 +1,9 @@
+{
+  "parent": "block/template_glass_pane_post",
+  "textures": {
+    "particle": "industry_cubed:block/cleanroom_floor",
+    "pane": "industry_cubed:block/cleanroom_floor",
+    "edge": "minecraft:block/bone_block_side"
+  },
+  "render_type": "cutout_mipped"
+}

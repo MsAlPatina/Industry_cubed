@@ -1,0 +1,13 @@
+{
+  "texture": "textures/label/notice.png",
+  "textureWidth": 700,
+  "textureHeight": 525,
+  "text": {
+    "x": 45, "y": 175, "width": 610, "height": 310,
+    "maxLines": 4,
+    "color": "#111111",
+    "align": "center",
+    "valign": "middle",
+    "font": "industry_cubed:arial_like_bold"
+  }
+}

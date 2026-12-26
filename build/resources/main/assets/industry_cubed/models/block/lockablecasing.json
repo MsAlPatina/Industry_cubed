@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/casing_bb_lockout",
+  "textures": {
+    "all": "minecraft:block/light_gray_concrete",
+    "particle": "minecraft:block/light_gray_concrete",
+    "missing": "industry_cubed:block/air"
+  },
+  "render_type": "solid"
+}

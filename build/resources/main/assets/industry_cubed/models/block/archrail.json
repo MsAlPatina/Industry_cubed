@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/arch_rail_45",
+  "textures": {
+    "all": "minecraft:block/water_overlay",
+    "particle": "minecraft:block/water_overlay",
+    "missing": "minecraft:block/water_overlay"
+  },
+  "render_type": "solid"
+}

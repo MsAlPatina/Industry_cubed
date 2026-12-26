@@ -1,0 +1,11 @@
+{
+  "parent": "industry_cubed:custom/safety_fence_k",
+  "textures": {
+    "all": "minecraft:block/light_gray_concrete",
+    "particle": "minecraft:block/light_gray_concrete",
+    "0": "minecraft:block/orange_concrete",
+    "1": "minecraft:block/orange_concrete",
+    "2": "industry_cubed:block/bounding_box"
+  },
+  "render_type": "cutout"
+}

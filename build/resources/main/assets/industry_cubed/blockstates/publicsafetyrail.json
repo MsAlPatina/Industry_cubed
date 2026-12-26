@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/publicsafetyrail"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/publicsafetyrail",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/publicsafetyrail",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/publicsafetyrail",
+      "y": 270
+    }
+  }
+}

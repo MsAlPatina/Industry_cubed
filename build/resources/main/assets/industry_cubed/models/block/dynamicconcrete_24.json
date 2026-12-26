@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "industry_cubed:block/saturation_24",
+    "up": "industry_cubed:block/saturation_24",
+    "north": "industry_cubed:block/saturation_24",
+    "east": "industry_cubed:block/saturation_24",
+    "south": "industry_cubed:block/saturation_24",
+    "west": "industry_cubed:block/saturation_24",
+    "particle": "minecraft:block/green_concrete_powder"
+  },
+  "render_type": "solid"
+}

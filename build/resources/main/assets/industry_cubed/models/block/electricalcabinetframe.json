@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/electrical_cabinet_frame",
+  "textures": {
+    "all": "industry_cubed:block/rail",
+    "particle": "industry_cubed:block/rail",
+    "0": "industry_cubed:block/rail"
+  },
+  "render_type": "translucent"
+}

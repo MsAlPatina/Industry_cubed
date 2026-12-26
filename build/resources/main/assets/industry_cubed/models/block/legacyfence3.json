@@ -1,0 +1,10 @@
+{
+  "parent": "industry_cubed:custom/safety_fence_rusted",
+  "textures": {
+    "all": "industry_cubed:block/rust",
+    "particle": "industry_cubed:block/rust",
+    "2": "industry_cubed:block/rust",
+    "3": "industry_cubed:block/bounding_box"
+  },
+  "render_type": "cutout"
+}

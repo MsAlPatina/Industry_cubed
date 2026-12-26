@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "industry_cubed:item/forgotten_catwalk_solid_rusted"
+  },
+  "render_type": "translucent"
+}

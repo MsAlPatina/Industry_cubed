@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/decorativebanister"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/decorativebanister",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/decorativebanister",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/decorativebanister",
+      "y": 270
+    }
+  }
+}

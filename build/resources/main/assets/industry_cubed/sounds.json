@@ -1,0 +1,10 @@
+{
+  "woo": {
+    "sounds": [
+      {
+        "name": "industry_cubed:woo",
+        "stream": false
+      }
+    ]
+  }
+}

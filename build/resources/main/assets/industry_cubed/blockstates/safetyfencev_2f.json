@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/safetyfencev_2f"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/safetyfencev_2f",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/safetyfencev_2f",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/safetyfencev_2f",
+      "y": 270
+    }
+  }
+}

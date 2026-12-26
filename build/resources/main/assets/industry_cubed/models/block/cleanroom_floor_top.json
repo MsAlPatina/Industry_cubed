@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "industry_cubed:block/cleanroom_floor",
+    "bottom": "industry_cubed:block/cleanroom_floor",
+    "top": "industry_cubed:block/cleanroom_floor",
+    "side": "minecraft:block/bone_block_side"
+  },
+  "render_type": "cutout_mipped"
+}

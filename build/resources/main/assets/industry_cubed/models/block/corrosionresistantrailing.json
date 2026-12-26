@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/g_rail_a",
+  "textures": {
+    "all": "minecraft:block/light_gray_concrete",
+    "particle": "minecraft:block/light_gray_concrete",
+    "0": "minecraft:block/water_overlay"
+  },
+  "render_type": "solid"
+}

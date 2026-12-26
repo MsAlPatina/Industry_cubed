@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/catwalkstair_3"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/catwalkstair_3",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/catwalkstair_3",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/catwalkstair_3",
+      "y": 270
+    }
+  }
+}

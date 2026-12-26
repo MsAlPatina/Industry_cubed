@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "industry_cubed:blocks/ibm_4100_controller",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "industry_cubed:ibm_4100_controller"
+        }
+      ]
+    }
+  ]
+}

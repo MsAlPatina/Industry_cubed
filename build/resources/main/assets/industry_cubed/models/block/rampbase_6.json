@@ -1,0 +1,10 @@
+{
+  "parent": "industry_cubed:custom/ramp_g",
+  "textures": {
+    "all": "industry_cubed:block/base",
+    "particle": "industry_cubed:block/base",
+    "0": "industry_cubed:block/pavement",
+    "1": "industry_cubed:block/base"
+  },
+  "render_type": "solid"
+}

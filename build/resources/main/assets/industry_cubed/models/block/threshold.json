@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/threshold",
+  "textures": {
+    "all": "industry_cubed:block/1",
+    "particle": "industry_cubed:block/1",
+    "missing": "minecraft:block/light_gray_concrete"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "left_right=true": {
+      "model": "industry_cubed:block/casingege_0"
+    },
+    "left_right=false": {
+      "model": "industry_cubed:block/casingege_1"
+    }
+  }
+}

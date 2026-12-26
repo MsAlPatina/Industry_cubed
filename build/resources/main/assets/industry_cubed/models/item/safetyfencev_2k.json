@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "industry_cubed:item/icon_9"
+  },
+  "render_type": "translucent"
+}

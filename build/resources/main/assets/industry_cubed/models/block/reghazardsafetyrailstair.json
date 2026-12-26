@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/y_rail_b",
+  "textures": {
+    "all": "minecraft:block/yellow_concrete",
+    "particle": "minecraft:block/yellow_concrete",
+    "0": "minecraft:block/yellow_concrete"
+  },
+  "render_type": "solid"
+}

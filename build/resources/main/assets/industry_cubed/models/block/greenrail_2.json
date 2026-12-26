@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/green_railing_b",
+  "textures": {
+    "all": "minecraft:block/blue_concrete",
+    "particle": "minecraft:block/blue_concrete",
+    "0": "industry_cubed:block/fence_2"
+  },
+  "render_type": "solid"
+}

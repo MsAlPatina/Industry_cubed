@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "industry_cubed:item/rusted_frameless_grate"
+  },
+  "render_type": "translucent"
+}

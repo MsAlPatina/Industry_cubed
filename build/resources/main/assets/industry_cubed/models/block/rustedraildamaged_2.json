@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/r_rail_damaged_b",
+  "textures": {
+    "all": "industry_cubed:block/rust",
+    "particle": "industry_cubed:block/rust",
+    "0": "industry_cubed:block/rust"
+  },
+  "render_type": "solid"
+}

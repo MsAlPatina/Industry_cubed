@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "industry_cubed:block/rusteddiamondplating"
+    },
+    "type=top": {
+      "model": "industry_cubed:block/rusteddiamondplating_top"
+    },
+    "type=double": {
+      "model": "industry_cubed:block/rusteddiamondplating_full"
+    }
+  }
+}

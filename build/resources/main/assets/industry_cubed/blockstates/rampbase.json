@@ -1,0 +1,188 @@
+{
+  "variants": {
+    "facing=north,slope=1": {
+      "model": "industry_cubed:block/rampbase_0"
+    },
+    "facing=north,slope=2": {
+      "model": "industry_cubed:block/rampbase_1"
+    },
+    "facing=north,slope=3": {
+      "model": "industry_cubed:block/rampbase_2"
+    },
+    "facing=north,slope=4": {
+      "model": "industry_cubed:block/rampbase_3"
+    },
+    "facing=north,slope=5": {
+      "model": "industry_cubed:block/rampbase_4"
+    },
+    "facing=north,slope=6": {
+      "model": "industry_cubed:block/rampbase_5"
+    },
+    "facing=north,slope=7": {
+      "model": "industry_cubed:block/rampbase_6"
+    },
+    "facing=north,slope=8": {
+      "model": "industry_cubed:block/rampbase_7"
+    },
+    "facing=east,slope=1": {
+      "model": "industry_cubed:block/rampbase_0",
+      "y": 90
+    },
+    "facing=east,slope=2": {
+      "model": "industry_cubed:block/rampbase_1",
+      "y": 90
+    },
+    "facing=east,slope=3": {
+      "model": "industry_cubed:block/rampbase_2",
+      "y": 90
+    },
+    "facing=east,slope=4": {
+      "model": "industry_cubed:block/rampbase_3",
+      "y": 90
+    },
+    "facing=east,slope=5": {
+      "model": "industry_cubed:block/rampbase_4",
+      "y": 90
+    },
+    "facing=east,slope=6": {
+      "model": "industry_cubed:block/rampbase_5",
+      "y": 90
+    },
+    "facing=east,slope=7": {
+      "model": "industry_cubed:block/rampbase_6",
+      "y": 90
+    },
+    "facing=east,slope=8": {
+      "model": "industry_cubed:block/rampbase_7",
+      "y": 90
+    },
+    "facing=south,slope=1": {
+      "model": "industry_cubed:block/rampbase_0",
+      "y": 180
+    },
+    "facing=south,slope=2": {
+      "model": "industry_cubed:block/rampbase_1",
+      "y": 180
+    },
+    "facing=south,slope=3": {
+      "model": "industry_cubed:block/rampbase_2",
+      "y": 180
+    },
+    "facing=south,slope=4": {
+      "model": "industry_cubed:block/rampbase_3",
+      "y": 180
+    },
+    "facing=south,slope=5": {
+      "model": "industry_cubed:block/rampbase_4",
+      "y": 180
+    },
+    "facing=south,slope=6": {
+      "model": "industry_cubed:block/rampbase_5",
+      "y": 180
+    },
+    "facing=south,slope=7": {
+      "model": "industry_cubed:block/rampbase_6",
+      "y": 180
+    },
+    "facing=south,slope=8": {
+      "model": "industry_cubed:block/rampbase_7",
+      "y": 180
+    },
+    "facing=west,slope=1": {
+      "model": "industry_cubed:block/rampbase_0",
+      "y": 270
+    },
+    "facing=west,slope=2": {
+      "model": "industry_cubed:block/rampbase_1",
+      "y": 270
+    },
+    "facing=west,slope=3": {
+      "model": "industry_cubed:block/rampbase_2",
+      "y": 270
+    },
+    "facing=west,slope=4": {
+      "model": "industry_cubed:block/rampbase_3",
+      "y": 270
+    },
+    "facing=west,slope=5": {
+      "model": "industry_cubed:block/rampbase_4",
+      "y": 270
+    },
+    "facing=west,slope=6": {
+      "model": "industry_cubed:block/rampbase_5",
+      "y": 270
+    },
+    "facing=west,slope=7": {
+      "model": "industry_cubed:block/rampbase_6",
+      "y": 270
+    },
+    "facing=west,slope=8": {
+      "model": "industry_cubed:block/rampbase_7",
+      "y": 270
+    },
+    "facing=up,slope=1": {
+      "model": "industry_cubed:block/rampbase_0",
+      "x": 270
+    },
+    "facing=up,slope=2": {
+      "model": "industry_cubed:block/rampbase_1",
+      "x": 270
+    },
+    "facing=up,slope=3": {
+      "model": "industry_cubed:block/rampbase_2",
+      "x": 270
+    },
+    "facing=up,slope=4": {
+      "model": "industry_cubed:block/rampbase_3",
+      "x": 270
+    },
+    "facing=up,slope=5": {
+      "model": "industry_cubed:block/rampbase_4",
+      "x": 270
+    },
+    "facing=up,slope=6": {
+      "model": "industry_cubed:block/rampbase_5",
+      "x": 270
+    },
+    "facing=up,slope=7": {
+      "model": "industry_cubed:block/rampbase_6",
+      "x": 270
+    },
+    "facing=up,slope=8": {
+      "model": "industry_cubed:block/rampbase_7",
+      "x": 270
+    },
+    "facing=down,slope=1": {
+      "model": "industry_cubed:block/rampbase_0",
+      "x": 90
+    },
+    "facing=down,slope=2": {
+      "model": "industry_cubed:block/rampbase_1",
+      "x": 90
+    },
+    "facing=down,slope=3": {
+      "model": "industry_cubed:block/rampbase_2",
+      "x": 90
+    },
+    "facing=down,slope=4": {
+      "model": "industry_cubed:block/rampbase_3",
+      "x": 90
+    },
+    "facing=down,slope=5": {
+      "model": "industry_cubed:block/rampbase_4",
+      "x": 90
+    },
+    "facing=down,slope=6": {
+      "model": "industry_cubed:block/rampbase_5",
+      "x": 90
+    },
+    "facing=down,slope=7": {
+      "model": "industry_cubed:block/rampbase_6",
+      "x": 90
+    },
+    "facing=down,slope=8": {
+      "model": "industry_cubed:block/rampbase_7",
+      "x": 90
+    }
+  }
+}

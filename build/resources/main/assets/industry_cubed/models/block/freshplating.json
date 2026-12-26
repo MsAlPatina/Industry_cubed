@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "industry_cubed:block/texture",
+    "bottom": "industry_cubed:block/texture",
+    "top": "industry_cubed:block/fresh_diamond_plating",
+    "side": "industry_cubed:block/texture"
+  },
+  "render_type": "solid"
+}

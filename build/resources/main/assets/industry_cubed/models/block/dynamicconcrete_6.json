@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "industry_cubed:block/saturation_6",
+    "up": "industry_cubed:block/saturation_6",
+    "north": "industry_cubed:block/saturation_6",
+    "east": "industry_cubed:block/saturation_6",
+    "south": "industry_cubed:block/saturation_6",
+    "west": "industry_cubed:block/saturation_6",
+    "particle": "industry_cubed:block/saturation"
+  },
+  "render_type": "solid"
+}
