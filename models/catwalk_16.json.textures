@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "1": "minecraft:yellow_concrete",
+        "2": "diamond_plate"
+      }
+    }
+  }
+}

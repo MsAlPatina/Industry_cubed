@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_glass_pane_noside",
+  "textures": {
+    "pane": "industry_cubed:block/cleanroom_floor",
+    "particle": "industry_cubed:block/cleanroom_floor"
+  },
+  "render_type": "cutout_mipped"
+}

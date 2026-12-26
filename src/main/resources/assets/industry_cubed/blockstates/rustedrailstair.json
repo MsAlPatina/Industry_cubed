@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/rustedrailstair"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/rustedrailstair",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/rustedrailstair",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/rustedrailstair",
+      "y": 270
+    }
+  }
+}

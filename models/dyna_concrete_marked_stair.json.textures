@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "2": "saturation_0a",
+        "4": "alpha4",
+        "7": "pavement",
+        "8": "yeller"
+      }
+    }
+  }
+}

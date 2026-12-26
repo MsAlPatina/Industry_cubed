@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "texture1",
+        "1": "ring",
+        "2": "support"
+      }
+    }
+  }
+}

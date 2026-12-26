@@ -1,0 +1,10 @@
+{
+  "parent": "industry_cubed:custom/concrete_platform",
+  "textures": {
+    "all": "industry_cubed:block/catwalk_frame",
+    "particle": "industry_cubed:block/catwalk_frame",
+    "1": "industry_cubed:block/texture1",
+    "2": "industry_cubed:block/cement"
+  },
+  "render_type": "solid"
+}

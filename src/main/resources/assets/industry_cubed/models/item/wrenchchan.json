@@ -1,0 +1,15 @@
+{
+  "parent": "industry_cubed:custom/wrenchchan",
+  "textures": {
+    "1": "industry_cubed:block/skin",
+    "2": "industry_cubed:block/face",
+    "3": "industry_cubed:block/torso",
+    "4": "industry_cubed:block/wrench_one",
+    "5": "industry_cubed:block/hair",
+    "6": "industry_cubed:block/hat",
+    "7": "industry_cubed:block/shirt",
+    "8": "industry_cubed:block/tie",
+    "9": "industry_cubed:block/glasses",
+    "particle": "industry_cubed:item/wrench_chan"
+  }
+}

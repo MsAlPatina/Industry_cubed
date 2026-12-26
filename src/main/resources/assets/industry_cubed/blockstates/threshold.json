@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/threshold"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/threshold",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/threshold",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/threshold",
+      "y": 270
+    }
+  }
+}

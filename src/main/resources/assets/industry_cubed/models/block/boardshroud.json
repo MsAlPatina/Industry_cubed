@@ -1,0 +1,11 @@
+{
+  "parent": "industry_cubed:custom/shroud_1",
+  "textures": {
+    "all": "industry_cubed:block/shroud_main",
+    "particle": "industry_cubed:block/shroud_main",
+    "0": "industry_cubed:block/shroud_main",
+    "2": "industry_cubed:block/ring",
+    "missing": "minecraft:block/red_stained_glass"
+  },
+  "render_type": "translucent"
+}

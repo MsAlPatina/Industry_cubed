@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "1": "minecraft:blue_concrete",
+        "2": "minecraft:smooth_stone"
+      }
+    }
+  }
+}

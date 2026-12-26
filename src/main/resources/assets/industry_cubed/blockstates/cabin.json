@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/cabin"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/cabin",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/cabin",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/cabin",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "industry_cubed:block/cabin",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "industry_cubed:block/cabin",
+      "x": 90
+    }
+  }
+}

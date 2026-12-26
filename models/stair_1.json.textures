@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "1": "rail",
+        "2": "minecraft:smooth_stone"
+      }
+    }
+  }
+}

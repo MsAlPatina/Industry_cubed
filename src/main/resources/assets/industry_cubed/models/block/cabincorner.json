@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/aaaa2",
+  "textures": {
+    "all": "industry_cubed:block/banister",
+    "particle": "industry_cubed:block/banister",
+    "missing": "industry_cubed:block/grate"
+  },
+  "render_type": "solid"
+}

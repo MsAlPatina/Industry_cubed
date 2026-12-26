@@ -1,0 +1,10 @@
+{
+  "parent": "industry_cubed:custom/stair_3",
+  "textures": {
+    "all": "minecraft:block/yellow_concrete",
+    "particle": "minecraft:block/yellow_concrete",
+    "1": "minecraft:block/orange_concrete",
+    "2": "minecraft:block/smooth_stone"
+  },
+  "render_type": "translucent"
+}

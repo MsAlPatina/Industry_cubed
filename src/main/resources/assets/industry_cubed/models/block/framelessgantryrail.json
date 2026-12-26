@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/frameless_gantry_rail",
+  "textures": {
+    "all": "industry_cubed:block/fence_8",
+    "particle": "industry_cubed:block/fence_8",
+    "0": "industry_cubed:block/fence_8"
+  },
+  "render_type": "solid"
+}

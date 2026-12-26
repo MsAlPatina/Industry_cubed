@@ -1,0 +1,62 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"elements": [
+		{
+			"from": [0, 7.9, -0.35],
+			"to": [23, 8.65, 0.45],
+			"rotation": {"angle": -45, "axis": "y", "origin": [0, 7.9, 0]},
+			"color": 6,
+			"faces": {
+				"north": {"uv": [0, 1.25, 16, 2], "texture": "#missing"},
+				"east": {"uv": [1.55, 1.25, 2.35, 2], "texture": "#missing"},
+				"south": {"uv": [0, 1.25, 16, 2], "texture": "#missing"},
+				"west": {"uv": [0, 1.25, 0.8, 2], "texture": "#missing"},
+				"up": {"uv": [0, 0, 16, 0.8], "texture": "#missing"},
+				"down": {"uv": [0, 1.55, 16, 2.35], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [0, 15.9, -0.35],
+			"to": [23, 16.65, 0.45],
+			"rotation": {"angle": -45, "axis": "y", "origin": [0, 15.9, 0]},
+			"color": 6,
+			"faces": {
+				"north": {"uv": [0, 1.25, 16, 2], "texture": "#missing"},
+				"east": {"uv": [1.55, 1.25, 2.35, 2], "texture": "#missing"},
+				"south": {"uv": [0, 1.25, 16, 2], "texture": "#missing"},
+				"west": {"uv": [0, 1.25, 0.8, 2], "texture": "#missing"},
+				"up": {"uv": [0, 0, 16, 0.8], "texture": "#missing"},
+				"down": {"uv": [0, 1.55, 16, 2.35], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [11, 0, -0.2],
+			"to": [11.75, 16.45, 0.3],
+			"rotation": {"angle": -45, "axis": "y", "origin": [0, 16, 0]},
+			"color": 6,
+			"faces": {
+				"north": {"uv": [11.25, 0, 12, 16], "texture": "#missing"},
+				"east": {"uv": [1.7, 0, 2.2, 16], "texture": "#missing"},
+				"south": {"uv": [4, 0, 4.75, 16], "texture": "#missing"},
+				"west": {"uv": [0.25, 0, 0.75, 16], "texture": "#missing"},
+				"up": {"uv": [4, 0.25, 4.75, 0.75], "texture": "#missing"},
+				"down": {"uv": [4, 1.7, 4.75, 2.2], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [10.75, -1, -0.45],
+			"to": [12, 1.45, 0.55],
+			"rotation": {"angle": -45, "axis": "y", "origin": [0, 16, 0]},
+			"color": 6,
+			"faces": {
+				"north": {"uv": [11.25, 0, 12, 16], "texture": "#missing"},
+				"east": {"uv": [1.7, 0, 2.2, 16], "texture": "#missing"},
+				"south": {"uv": [4, 0, 4.75, 16], "texture": "#missing"},
+				"west": {"uv": [0.25, 0, 0.75, 16], "texture": "#missing"},
+				"up": {"uv": [4, 0.25, 4.75, 0.75], "texture": "#missing"},
+				"down": {"uv": [4, 1.7, 4.75, 2.2], "texture": "#missing"}
+			}
+		}
+	]
+}

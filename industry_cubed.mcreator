@@ -1,0 +1,4070 @@
+{
+  "mod_elements": [
+    {
+      "name": "Industrial",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "industrial",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "IBM1400Controller",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ibm_4100_controller",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/IBM1400ControllerBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/ibm_4100_controller.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/ibm_4100_controller.json",
+          "src/main/resources/assets/industry_cubed/blockstates/ibm_4100_controller.json",
+          "src/main/resources/assets/industry_cubed/models/block/ibm_4100_controller.json"
+        ]
+      },
+      "path": "~/datacenters"
+    },
+    {
+      "name": "NSR1501",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nsr_1501",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/nsr_1501.json",
+          "src/main/resources/assets/industry_cubed/models/block/nsr_1501.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/nsr_1501.json",
+          "src/main/resources/assets/industry_cubed/blockstates/nsr_1501.json",
+          "src/main/java/net/mcreator/industry_cubed/block/NSR1501Block.java"
+        ]
+      },
+      "path": "~/Cleanroom Cel"
+    },
+    {
+      "name": "NSRConsole",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nsr_console",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/NSRConsoleBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/nsr_console.json",
+          "src/main/resources/assets/industry_cubed/blockstates/nsr_console.json",
+          "src/main/resources/assets/industry_cubed/models/item/nsr_console.json",
+          "src/main/resources/assets/industry_cubed/models/block/nsr_console.json"
+        ]
+      },
+      "path": "~/Cleanroom Cel"
+    },
+    {
+      "name": "CleanroomFloor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cleanroom_floor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/cleanroom_floor_top.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/cleanroom_floor.json",
+          "src/main/resources/assets/industry_cubed/models/block/cleanroom_floor.json",
+          "src/main/resources/assets/industry_cubed/models/block/cleanroom_floor_full.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CleanroomFloorBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/cleanroom_floor.json",
+          "src/main/resources/assets/industry_cubed/blockstates/cleanroom_floor.json"
+        ]
+      },
+      "path": "~/Cleanroom Cel"
+    },
+    {
+      "name": "Lateralgrating",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lateralgrating",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/LateralgratingBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/lateralgrating_noside_alt.json",
+          "src/main/resources/assets/industry_cubed/models/item/lateralgrating.json",
+          "src/main/resources/assets/industry_cubed/models/block/lateralgrating_side_alt.json",
+          "src/main/resources/assets/industry_cubed/blockstates/lateralgrating.json",
+          "src/main/resources/assets/industry_cubed/models/block/lateralgrating_post.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/lateralgrating.json",
+          "src/main/resources/assets/industry_cubed/models/block/lateralgrating_noside.json",
+          "src/main/resources/assets/industry_cubed/models/block/lateralgrating_side.json"
+        ]
+      },
+      "path": "~/Cleanroom Cel"
+    },
+    {
+      "name": "Lowhazardsafetyrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lowhazardsafetyrail",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/lowhazardsafetyrail.json",
+          "src/main/resources/assets/industry_cubed/blockstates/lowhazardsafetyrail.json",
+          "src/main/resources/assets/industry_cubed/models/item/lowhazardsafetyrail.json",
+          "src/main/resources/assets/industry_cubed/models/block/lowhazardsafetyrail.json",
+          "src/main/java/net/mcreator/industry_cubed/block/LowhazardsafetyrailBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Low hazard safety rail"
+    },
+    {
+      "name": "Reghazardsafetyrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reghazardsafetyrail",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/reghazardsafetyrail.json",
+          "src/main/java/net/mcreator/industry_cubed/block/ReghazardsafetyrailBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/reghazardsafetyrail.json",
+          "src/main/resources/assets/industry_cubed/models/block/reghazardsafetyrail.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/reghazardsafetyrail.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Reg hazard safety rail"
+    },
+    {
+      "name": "Highvissafteyrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "highvissafteyrail",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/HighvissafteyrailBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/highvissafteyrail.json",
+          "src/main/resources/assets/industry_cubed/models/block/highvissafteyrail.json",
+          "src/main/resources/assets/industry_cubed/blockstates/highvissafteyrail.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/highvissafteyrail.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/High-vis Railing"
+    },
+    {
+      "name": "Structuralrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "structuralrail",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/structuralrail.json",
+          "src/main/resources/assets/industry_cubed/models/item/structuralrail.json",
+          "src/main/java/net/mcreator/industry_cubed/block/StructuralrailBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/structuralrail.json",
+          "src/main/resources/assets/industry_cubed/models/block/structuralrail.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Structural Rail"
+    },
+    {
+      "name": "Reghazardsafetyrailcap",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reghazardsafetyrailcap",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/ReghazardsafetyrailcapBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/reghazardsafetyrailcap.json",
+          "src/main/resources/assets/industry_cubed/blockstates/reghazardsafetyrailcap.json",
+          "src/main/resources/assets/industry_cubed/models/block/reghazardsafetyrailcap.json",
+          "src/main/resources/assets/industry_cubed/models/item/reghazardsafetyrailcap.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Reg hazard safety rail"
+    },
+    {
+      "name": "Highvissafteyrailcap",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "highvissafteyrailcap",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/HighvissafteyrailcapBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/highvissafteyrailcap.json",
+          "src/main/resources/assets/industry_cubed/models/block/highvissafteyrailcap.json",
+          "src/main/resources/assets/industry_cubed/blockstates/highvissafteyrailcap.json",
+          "src/main/resources/assets/industry_cubed/models/item/highvissafteyrailcap.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/High-vis Railing"
+    },
+    {
+      "name": "Structuralrailcap",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "structuralrailcap",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/structuralrailcap.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/structuralrailcap.json",
+          "src/main/java/net/mcreator/industry_cubed/block/StructuralrailcapBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/structuralrailcap.json",
+          "src/main/resources/assets/industry_cubed/blockstates/structuralrailcap.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Structural Rail"
+    },
+    {
+      "name": "Pedestriansafteyrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pedestriansafteyrail",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/pedestriansafteyrail.json",
+          "src/main/resources/assets/industry_cubed/models/block/pedestriansafteyrail.json",
+          "src/main/resources/assets/industry_cubed/blockstates/pedestriansafteyrail.json",
+          "src/main/java/net/mcreator/industry_cubed/block/PedestriansafteyrailBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/pedestriansafteyrail.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Pedestrian safety rail"
+    },
+    {
+      "name": "Pedestriansafteyrailcap",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pedestriansafteyrailcap",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/PedestriansafteyrailcapBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/pedestriansafteyrailcap.json",
+          "src/main/resources/assets/industry_cubed/models/item/pedestriansafteyrailcap.json",
+          "src/main/resources/assets/industry_cubed/models/block/pedestriansafteyrailcap.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/pedestriansafteyrailcap.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Pedestrian safety rail"
+    },
+    {
+      "name": "Fallprotectionrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fallprotectionrail",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/fallprotectionrail.json",
+          "src/main/java/net/mcreator/industry_cubed/block/FallprotectionrailBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/fallprotectionrail.json",
+          "src/main/resources/assets/industry_cubed/models/block/fallprotectionrail.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/fallprotectionrail.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Fall protection rail"
+    },
+    {
+      "name": "Fallprotectionrailcap",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fallprotectionrailcap",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/fallprotectionrailcap.json",
+          "src/main/resources/assets/industry_cubed/blockstates/fallprotectionrailcap.json",
+          "src/main/java/net/mcreator/industry_cubed/block/FallprotectionrailcapBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/fallprotectionrailcap.json",
+          "src/main/resources/assets/industry_cubed/models/block/fallprotectionrailcap.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Fall protection rail"
+    },
+    {
+      "name": "Reghazardsafetyrailstair",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reghazardsafetyrailstair",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/reghazardsafetyrailstair.json",
+          "src/main/resources/assets/industry_cubed/models/item/reghazardsafetyrailstair.json",
+          "src/main/resources/assets/industry_cubed/models/block/reghazardsafetyrailstair.json",
+          "src/main/java/net/mcreator/industry_cubed/block/ReghazardsafetyrailstairBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/reghazardsafetyrailstair.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Reg hazard safety rail"
+    },
+    {
+      "name": "Lowhazardsafetyrailstair",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lowhazardsafetyrailstair",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/lowhazardsafetyrailstair.json",
+          "src/main/resources/assets/industry_cubed/models/block/lowhazardsafetyrailstair.json",
+          "src/main/resources/assets/industry_cubed/models/item/lowhazardsafetyrailstair.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/lowhazardsafetyrailstair.json",
+          "src/main/java/net/mcreator/industry_cubed/block/LowhazardsafetyrailstairBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Low hazard safety rail"
+    },
+    {
+      "name": "Lowhazardsafetyrailcap",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lowhazardsafetyrailcap",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/lowhazardsafetyrailcap.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/lowhazardsafetyrailcap.json",
+          "src/main/java/net/mcreator/industry_cubed/block/LowhazardsafetyrailcapBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/lowhazardsafetyrailcap.json",
+          "src/main/resources/assets/industry_cubed/models/block/lowhazardsafetyrailcap.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Low hazard safety rail"
+    },
+    {
+      "name": "Highvissafteyrailstair",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "highvissafteyrailstair",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/HighvissafteyrailstairBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/highvissafteyrailstair.json",
+          "src/main/resources/assets/industry_cubed/blockstates/highvissafteyrailstair.json",
+          "src/main/resources/assets/industry_cubed/models/block/highvissafteyrailstair.json",
+          "src/main/resources/assets/industry_cubed/models/item/highvissafteyrailstair.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/High-vis Railing"
+    },
+    {
+      "name": "Structuralrailstair",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "structuralrailstair",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/structuralrailstair.json",
+          "src/main/resources/assets/industry_cubed/models/item/structuralrailstair.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/structuralrailstair.json",
+          "src/main/resources/assets/industry_cubed/blockstates/structuralrailstair.json",
+          "src/main/java/net/mcreator/industry_cubed/block/StructuralrailstairBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Structural Rail"
+    },
+    {
+      "name": "Pedestriansafteyrailstair",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pedestriansafteyrailstair",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/pedestriansafteyrailstair.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/pedestriansafteyrailstair.json",
+          "src/main/java/net/mcreator/industry_cubed/block/PedestriansafteyrailstairBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/pedestriansafteyrailstair.json",
+          "src/main/resources/assets/industry_cubed/models/block/pedestriansafteyrailstair.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Pedestrian safety rail"
+    },
+    {
+      "name": "Corrosionresistantrailing",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "corrosionresistantrailing",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/corrosionresistantrailing.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/corrosionresistantrailing.json",
+          "src/main/resources/assets/industry_cubed/models/block/corrosionresistantrailing.json",
+          "src/main/resources/assets/industry_cubed/models/item/corrosionresistantrailing.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CorrosionresistantrailingBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/corrosion-resistant railing"
+    },
+    {
+      "name": "Corrosionresistantrailingcap",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "corrosionresistantrailingcap",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/corrosionresistantrailingcap.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/corrosionresistantrailingcap.json",
+          "src/main/resources/assets/industry_cubed/models/block/corrosionresistantrailingcap.json",
+          "src/main/resources/assets/industry_cubed/blockstates/corrosionresistantrailingcap.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CorrosionresistantrailingcapBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/corrosion-resistant railing"
+    },
+    {
+      "name": "Corrosionresistantrailingstair",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "corrosionresistantrailingstair",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/corrosionresistantrailingstair.json",
+          "src/main/resources/assets/industry_cubed/blockstates/corrosionresistantrailingstair.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CorrosionresistantrailingstairBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/corrosionresistantrailingstair.json",
+          "src/main/resources/assets/industry_cubed/models/block/corrosionresistantrailingstair.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/corrosion-resistant railing"
+    },
+    {
+      "name": "Decorativebanister",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "decorativebanister",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/decorativebanister.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/decorativebanister.json",
+          "src/main/resources/assets/industry_cubed/blockstates/decorativebanister.json",
+          "src/main/resources/assets/industry_cubed/models/block/decorativebanister.json",
+          "src/main/java/net/mcreator/industry_cubed/block/DecorativebanisterBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Decorative Banister"
+    },
+    {
+      "name": "Decorativebanisterstair",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "decorativebanisterstair",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/DecorativebanisterstairBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/decorativebanisterstair.json",
+          "src/main/resources/assets/industry_cubed/models/item/decorativebanisterstair.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/decorativebanisterstair.json",
+          "src/main/resources/assets/industry_cubed/blockstates/decorativebanisterstair.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Decorative Banister"
+    },
+    {
+      "name": "Rustedrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rustedrail",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/rustedrail.json",
+          "src/main/resources/assets/industry_cubed/models/block/rustedrail.json",
+          "src/main/java/net/mcreator/industry_cubed/block/RustedrailBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/rustedrail.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/rustedrail.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Rusted Railing"
+    },
+    {
+      "name": "Rustedrailcap",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rustedrailcap",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/rustedrailcap.json",
+          "src/main/resources/assets/industry_cubed/blockstates/rustedrailcap.json",
+          "src/main/java/net/mcreator/industry_cubed/block/RustedrailcapBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/rustedrailcap.json",
+          "src/main/resources/assets/industry_cubed/models/block/rustedrailcap.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Rusted Railing"
+    },
+    {
+      "name": "Rustedrailstair",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rustedrailstair",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/rustedrailstair.json",
+          "src/main/resources/assets/industry_cubed/models/item/rustedrailstair.json",
+          "src/main/java/net/mcreator/industry_cubed/block/RustedrailstairBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/rustedrailstair.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/rustedrailstair.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Rusted Railing"
+    },
+    {
+      "name": "SafetyElements",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safety_elements",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Hazard Protection"
+    },
+    {
+      "name": "Rustedraildamaged",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rustedraildamaged",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/rustedraildamaged.json",
+          "src/main/resources/assets/industry_cubed/blockstates/rustedraildamaged.json",
+          "src/main/resources/assets/industry_cubed/models/item/rustedraildamaged.json",
+          "src/main/resources/assets/industry_cubed/models/block/rustedraildamaged.json",
+          "src/main/java/net/mcreator/industry_cubed/block/RustedraildamagedBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Rusted Railing"
+    },
+    {
+      "name": "Rustedraildamaged2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rustedraildamaged_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/rustedraildamaged_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/rustedraildamaged_2.json",
+          "src/main/resources/assets/industry_cubed/models/item/rustedraildamaged_2.json",
+          "src/main/resources/assets/industry_cubed/blockstates/rustedraildamaged_2.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Rustedraildamaged2Block.java"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Rusted Railing"
+    },
+    {
+      "name": "Rustedraillayingdown",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rustedraillayingdown",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/rustedraillayingdown.json",
+          "src/main/resources/assets/industry_cubed/models/item/rustedraillayingdown.json",
+          "src/main/java/net/mcreator/industry_cubed/block/RustedraillayingdownBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/rustedraillayingdown.json",
+          "src/main/resources/assets/industry_cubed/models/block/rustedraillayingdown.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/Rusted Railing"
+    },
+    {
+      "name": "Safetyfence",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "legacyfence1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/SafetyfenceBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/legacyfence1.json",
+          "src/main/resources/assets/industry_cubed/models/item/legacyfence1.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/legacyfence1.json",
+          "src/main/resources/assets/industry_cubed/models/block/legacyfence1.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/legacy fences"
+    },
+    {
+      "name": "Safetyfenceyellow",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "legacyfence2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/legacyfence2.json",
+          "src/main/resources/assets/industry_cubed/models/item/legacyfence2.json",
+          "src/main/java/net/mcreator/industry_cubed/block/SafetyfenceyellowBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/legacyfence2.json",
+          "src/main/resources/assets/industry_cubed/models/block/legacyfence2.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/legacy fences"
+    },
+    {
+      "name": "Safetyfencerusted",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "legacyfence3",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/legacyfence3.json",
+          "src/main/resources/assets/industry_cubed/models/item/legacyfence3.json",
+          "src/main/java/net/mcreator/industry_cubed/block/SafetyfencerustedBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/legacyfence3.json",
+          "src/main/resources/assets/industry_cubed/models/block/legacyfence3.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/legacy fences"
+    },
+    {
+      "name": "Safetyfencemesh",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "legacyfence4",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/legacyfence4.json",
+          "src/main/resources/assets/industry_cubed/models/block/legacyfence4.json",
+          "src/main/resources/assets/industry_cubed/models/item/legacyfence4.json",
+          "src/main/java/net/mcreator/industry_cubed/block/SafetyfencemeshBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/legacyfence4.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/legacy fences"
+    },
+    {
+      "name": "Safetyfencenp",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "legacyfence5",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/legacyfence5.json",
+          "src/main/java/net/mcreator/industry_cubed/block/SafetyfencenpBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/legacyfence5.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/legacyfence5.json",
+          "src/main/resources/assets/industry_cubed/models/block/legacyfence5.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/legacy fences"
+    },
+    {
+      "name": "Safetymeshfencenp",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "legacyfence6",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/legacyfence6.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/legacyfence6.json",
+          "src/main/java/net/mcreator/industry_cubed/block/SafetymeshfencenpBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/legacyfence6.json",
+          "src/main/resources/assets/industry_cubed/models/item/legacyfence6.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/legacy fences"
+    },
+    {
+      "name": "Safetymeshfencevar",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "legacyfence7",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/legacyfence7.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/legacyfence7.json",
+          "src/main/resources/assets/industry_cubed/blockstates/legacyfence7.json",
+          "src/main/resources/assets/industry_cubed/models/item/legacyfence7.json",
+          "src/main/java/net/mcreator/industry_cubed/block/SafetymeshfencevarBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/legacy fences"
+    },
+    {
+      "name": "Safetymeshfencevar2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "legacyfence8",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/legacyfence8.json",
+          "src/main/resources/assets/industry_cubed/models/item/legacyfence8.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/legacyfence8.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Safetymeshfencevar2Block.java",
+          "src/main/resources/assets/industry_cubed/blockstates/legacyfence8.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/legacy fences"
+    },
+    {
+      "name": "Threshold",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "threshold",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/threshold.json",
+          "src/main/resources/assets/industry_cubed/models/item/threshold.json",
+          "src/main/java/net/mcreator/industry_cubed/block/ThresholdBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/threshold.json",
+          "src/main/resources/assets/industry_cubed/blockstates/threshold.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/braces"
+    },
+    {
+      "name": "Gateshroud",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gateshroud",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/gateshroud.json",
+          "src/main/resources/assets/industry_cubed/models/item/gateshroud.json",
+          "src/main/resources/assets/industry_cubed/models/block/gateshroud.json",
+          "src/main/resources/assets/industry_cubed/blockstates/gateshroud.json",
+          "src/main/java/net/mcreator/industry_cubed/block/GateshroudBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/braces"
+    },
+    {
+      "name": "Liftarm",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "liftarm",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/LiftarmBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/liftarm.json",
+          "src/main/resources/assets/industry_cubed/blockstates/liftarm.json",
+          "src/main/resources/assets/industry_cubed/models/block/liftarm.json",
+          "src/main/resources/assets/industry_cubed/models/item/liftarm.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/braces"
+    },
+    {
+      "name": "Safetymeshfencevar3",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "legacyfence9",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/legacyfence9.json",
+          "src/main/resources/assets/industry_cubed/models/block/legacyfence9.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Safetymeshfencevar3Block.java",
+          "src/main/resources/assets/industry_cubed/models/item/legacyfence9.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/legacyfence9.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/legacy fences"
+    },
+    {
+      "name": "Post2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "post_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/post_2_noside.json",
+          "src/main/resources/assets/industry_cubed/models/item/post_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/post_2_side_alt.json",
+          "src/main/resources/assets/industry_cubed/blockstates/post_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/post_2_side.json",
+          "src/main/resources/assets/industry_cubed/models/block/post_2_noside_alt.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Post2Block.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/post_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/post_2_post.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/braces"
+    },
+    {
+      "name": "Post3",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "post_3",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/Post3Block.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/post_3.json",
+          "src/main/resources/assets/industry_cubed/models/item/post_3.json",
+          "src/main/resources/assets/industry_cubed/models/block/post_3.json",
+          "src/main/resources/assets/industry_cubed/blockstates/post_3.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/braces"
+    },
+    {
+      "name": "Ceepanelshroud",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ceepanelshroud",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/CeepanelshroudBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/ceepanelshroud.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/ceepanelshroud.json",
+          "src/main/resources/assets/industry_cubed/models/block/ceepanelshroud.json",
+          "src/main/resources/assets/industry_cubed/blockstates/ceepanelshroud.json"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "Boardshroud",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boardshroud",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/BoardshroudBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/boardshroud.json",
+          "src/main/resources/assets/industry_cubed/models/block/boardshroud.json",
+          "src/main/resources/assets/industry_cubed/blockstates/boardshroud.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/boardshroud.json"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "Relaybox",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "relaybox",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/relaybox.json",
+          "src/main/resources/assets/industry_cubed/models/item/relaybox.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/relaybox.json",
+          "src/main/resources/assets/industry_cubed/models/block/relaybox.json",
+          "src/main/java/net/mcreator/industry_cubed/block/RelayboxBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "Safetyfencev2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2_a",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2Block.java",
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2_a.json",
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2_a.json",
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2_a.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2_a.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Safetyfencev2b",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2b",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2b.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2b.json",
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2b.json",
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2b.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2bBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Safetyfencev2c",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2c",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2c.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2cBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2c.json",
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2c.json",
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2c.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Safetyfencev2d",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2d",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2dBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2d.json",
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2d.json",
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2d.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2d.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Safetyfencev2e",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2e",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2e.json",
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2e.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2eBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2e.json",
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2e.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Safetyfencev2f",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2f",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2fBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2f.json",
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2f.json",
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2f.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2f.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Safetyfencev2g",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2g",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2g.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2g.json",
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2g.json",
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2g.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2gBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Safetyfencev2h",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2h",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2hBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2h.json",
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2h.json",
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2h.json",
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2h.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Safetyfencev2i",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2i",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2iBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2i.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2i.json",
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2i.json",
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2i.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Safetyfencev2j",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2j",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2j.json",
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2j.json",
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2j.json",
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2j.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2jBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Safetyfencev2k",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2k",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2k.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2k.json",
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2k.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2kBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2k.json"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Blankshroud",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blankshroud",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/BlankshroudBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/blankshroud.json",
+          "src/main/resources/assets/industry_cubed/models/block/blankshroud.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/blankshroud.json",
+          "src/main/resources/assets/industry_cubed/blockstates/blankshroud.json"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "Electricalcabinetframe",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "electricalcabinetframe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/electricalcabinetframe.json",
+          "src/main/resources/assets/industry_cubed/models/item/electricalcabinetframe.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/electricalcabinetframe.json",
+          "src/main/resources/assets/industry_cubed/blockstates/electricalcabinetframe.json",
+          "src/main/java/net/mcreator/industry_cubed/block/ElectricalcabinetframeBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "RBlankshroudack",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blank_rack_shroud",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/RBlankshroudackBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/blank_rack_shroud.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/blank_rack_shroud.json",
+          "src/main/resources/assets/industry_cubed/blockstates/blank_rack_shroud.json",
+          "src/main/resources/assets/industry_cubed/models/block/blank_rack_shroud.json"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "Safetyfencev2ka",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "safetyfencev_2ka",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/safetyfencev_2ka.json",
+          "src/main/resources/assets/industry_cubed/models/block/safetyfencev_2ka.json",
+          "src/main/resources/assets/industry_cubed/blockstates/safetyfencev_2ka.json",
+          "src/main/resources/assets/industry_cubed/models/item/safetyfencev_2ka.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Safetyfencev2kaBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/Safety Fences/safety fence V2"
+    },
+    {
+      "name": "Monitorshroud",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "monitorshroud",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/monitorshroud.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/monitorshroud.json",
+          "src/main/resources/assets/industry_cubed/blockstates/monitorshroud.json",
+          "src/main/java/net/mcreator/industry_cubed/block/MonitorshroudBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/monitorshroud.json"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "Catwalkstairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "catwalk_stair",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/catwalk_stair.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CatwalkstairsBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/catwalk_stair.json",
+          "src/main/resources/assets/industry_cubed/models/block/catwalk_stair.json",
+          "src/main/resources/assets/industry_cubed/blockstates/catwalk_stair.json"
+        ]
+      },
+      "path": "~/Hazard Protection/stairs"
+    },
+    {
+      "name": "Blockofimpendingdoom",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blockofimpendingdoom",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/blockofimpendingdoom.json",
+          "src/main/resources/assets/industry_cubed/blockstates/blockofimpendingdoom.json",
+          "src/main/resources/assets/industry_cubed/models/block/blockofimpendingdoom.json",
+          "src/main/java/net/mcreator/industry_cubed/block/BlockofimpendingdoomBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/blockofimpendingdoom.json"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "Catwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "catwalk",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/catwalk.json",
+          "src/main/resources/assets/industry_cubed/models/block/catwalk.json",
+          "src/main/resources/assets/industry_cubed/models/item/catwalk.json",
+          "src/main/resources/assets/industry_cubed/blockstates/catwalk.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CatwalkBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Catwalkstair2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "catwalkstair_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/catwalkstair_2.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Catwalkstair2Block.java",
+          "src/main/resources/assets/industry_cubed/blockstates/catwalkstair_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/catwalkstair_2.json",
+          "src/main/resources/assets/industry_cubed/models/item/catwalkstair_2.json"
+        ]
+      },
+      "path": "~/Hazard Protection/stairs"
+    },
+    {
+      "name": "Catwalkstair3",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "catwalkstair_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/catwalkstair_3.json",
+          "src/main/resources/assets/industry_cubed/models/block/catwalkstair_3.json",
+          "src/main/resources/assets/industry_cubed/blockstates/catwalkstair_3.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/catwalkstair_3.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Catwalkstair3Block.java"
+        ]
+      },
+      "path": "~/Hazard Protection/stairs"
+    },
+    {
+      "name": "Catwalkstair4",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "catwalkstair_4",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/catwalkstair_4.json",
+          "src/main/resources/assets/industry_cubed/blockstates/catwalkstair_4.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Catwalkstair4Block.java",
+          "src/main/resources/assets/industry_cubed/models/block/catwalkstair_4.json",
+          "src/main/resources/assets/industry_cubed/models/item/catwalkstair_4.json"
+        ]
+      },
+      "path": "~/Hazard Protection/stairs"
+    },
+    {
+      "name": "Catwalkstair5",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "catwalkstair_5",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/Catwalkstair5Block.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/catwalkstair_5.json",
+          "src/main/resources/assets/industry_cubed/models/block/catwalkstair_5.json",
+          "src/main/resources/assets/industry_cubed/blockstates/catwalkstair_5.json",
+          "src/main/resources/assets/industry_cubed/models/item/catwalkstair_5.json"
+        ]
+      },
+      "path": "~/Hazard Protection/stairs"
+    },
+    {
+      "name": "Catwalkstair6",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "catwalkstair_6",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/catwalkstair_6.json",
+          "src/main/resources/assets/industry_cubed/models/item/catwalkstair_6.json",
+          "src/main/resources/assets/industry_cubed/blockstates/catwalkstair_6.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/catwalkstair_6.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Catwalkstair6Block.java"
+        ]
+      },
+      "path": "~/Hazard Protection/stairs"
+    },
+    {
+      "name": "Catwalkstair7",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "catwalkstair_7",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/catwalkstair_7.json",
+          "src/main/resources/assets/industry_cubed/models/block/catwalkstair_7.json",
+          "src/main/resources/assets/industry_cubed/models/item/catwalkstair_7.json",
+          "src/main/resources/assets/industry_cubed/blockstates/catwalkstair_7.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Catwalkstair7Block.java"
+        ]
+      },
+      "path": "~/Hazard Protection/stairs"
+    },
+    {
+      "name": "Catwalkstair8",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "catwalkstair_8",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/catwalkstair_8.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Catwalkstair8Block.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/catwalkstair_8.json",
+          "src/main/resources/assets/industry_cubed/blockstates/catwalkstair_8.json",
+          "src/main/resources/assets/industry_cubed/models/item/catwalkstair_8.json"
+        ]
+      },
+      "path": "~/Hazard Protection/stairs"
+    },
+    {
+      "name": "Catwalkstair9",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "catwalkstair_9",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/Catwalkstair9Block.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/catwalkstair_9.json",
+          "src/main/resources/assets/industry_cubed/models/item/catwalkstair_9.json",
+          "src/main/resources/assets/industry_cubed/blockstates/catwalkstair_9.json",
+          "src/main/resources/assets/industry_cubed/models/block/catwalkstair_9.json"
+        ]
+      },
+      "path": "~/Hazard Protection/stairs"
+    },
+    {
+      "name": "Rusteddiamondplating",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rusteddiamondplating",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/rusteddiamondplating.json",
+          "src/main/resources/assets/industry_cubed/blockstates/rusteddiamondplating.json",
+          "src/main/resources/assets/industry_cubed/models/block/rusteddiamondplating_top.json",
+          "src/main/java/net/mcreator/industry_cubed/block/RusteddiamondplatingBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/rusteddiamondplating_full.json",
+          "src/main/resources/assets/industry_cubed/models/block/rusteddiamondplating.json",
+          "src/main/resources/assets/industry_cubed/models/item/rusteddiamondplating.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Forgottensolidcatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "forgottensolidcatwalk",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/forgottensolidcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/item/forgottensolidcatwalk.json",
+          "src/main/java/net/mcreator/industry_cubed/block/ForgottensolidcatwalkBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/forgottensolidcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/block/forgottensolidcatwalk.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Forgottengratedcatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "forgottengratedcatwalk",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/ForgottengratedcatwalkBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/forgottengratedcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/item/forgottengratedcatwalk.json",
+          "src/main/resources/assets/industry_cubed/blockstates/forgottengratedcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/block/forgottengratedcatwalk.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Freshplating",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freshplating",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/freshplating_full.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/freshplating.json",
+          "src/main/resources/assets/industry_cubed/models/item/freshplating.json",
+          "src/main/resources/assets/industry_cubed/models/block/freshplating.json",
+          "src/main/resources/assets/industry_cubed/models/block/freshplating_top.json",
+          "src/main/java/net/mcreator/industry_cubed/block/FreshplatingBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/freshplating.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Whitesolidcatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "whitesolidcatwalk",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/WhitesolidcatwalkBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/whitesolidcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/block/whitesolidcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/item/whitesolidcatwalk.json",
+          "src/main/resources/assets/industry_cubed/blockstates/whitesolidcatwalk.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Yellowsolidcatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "yellowsolidcatwalk",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/yellowsolidcatwalk.json",
+          "src/main/resources/assets/industry_cubed/blockstates/yellowsolidcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/item/yellowsolidcatwalk.json",
+          "src/main/java/net/mcreator/industry_cubed/block/YellowsolidcatwalkBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/yellowsolidcatwalk.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Rustedwhitesolidcatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rustedwhitesolidcatwalk",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/RustedwhitesolidcatwalkBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/rustedwhitesolidcatwalk.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/rustedwhitesolidcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/item/rustedwhitesolidcatwalk.json",
+          "src/main/resources/assets/industry_cubed/blockstates/rustedwhitesolidcatwalk.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Greencatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "greencatwalk",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/greencatwalk.json",
+          "src/main/java/net/mcreator/industry_cubed/block/GreencatwalkBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/greencatwalk.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/greencatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/block/greencatwalk.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Greenrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "greenrail",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/GreenrailBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/greenrail.json",
+          "src/main/resources/assets/industry_cubed/models/block/greenrail.json",
+          "src/main/resources/assets/industry_cubed/blockstates/greenrail.json",
+          "src/main/resources/assets/industry_cubed/models/item/greenrail.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/green_railing"
+    },
+    {
+      "name": "Forgottenrailing",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "forgottenrailing",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/ForgottenrailingBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/forgottenrailing.json",
+          "src/main/resources/assets/industry_cubed/models/item/forgottenrailing.json",
+          "src/main/resources/assets/industry_cubed/models/block/forgottenrailing.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/forgottenrailing.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/forgotten_railing"
+    },
+    {
+      "name": "Greenrail2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "greenrail_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/greenrail_2.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Greenrail2Block.java",
+          "src/main/resources/assets/industry_cubed/blockstates/greenrail_2.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/greenrail_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/greenrail_2.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/green_railing"
+    },
+    {
+      "name": "Greenrail3",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "greenrail_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/greenrail_3.json",
+          "src/main/resources/assets/industry_cubed/models/item/greenrail_3.json",
+          "src/main/resources/assets/industry_cubed/models/block/greenrail_3.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Greenrail3Block.java",
+          "src/main/resources/assets/industry_cubed/blockstates/greenrail_3.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/green_railing"
+    },
+    {
+      "name": "Forgottenrailing2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "forgottenrailing_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/Forgottenrailing2Block.java",
+          "src/main/resources/assets/industry_cubed/models/block/forgottenrailing_2.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/forgottenrailing_2.json",
+          "src/main/resources/assets/industry_cubed/models/item/forgottenrailing_2.json",
+          "src/main/resources/assets/industry_cubed/blockstates/forgottenrailing_2.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/forgotten_railing"
+    },
+    {
+      "name": "Forgottenrailing3",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "forgottenrailing_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/forgottenrailing_3.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/forgottenrailing_3.json",
+          "src/main/resources/assets/industry_cubed/models/block/forgottenrailing_3.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Forgottenrailing3Block.java",
+          "src/main/resources/assets/industry_cubed/blockstates/forgottenrailing_3.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/forgotten_railing"
+    },
+    {
+      "name": "Yellowrustedsolidcatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "yellowrustedsolidcatwalk",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/yellowrustedsolidcatwalk.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/yellowrustedsolidcatwalk.json",
+          "src/main/resources/assets/industry_cubed/blockstates/yellowrustedsolidcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/block/yellowrustedsolidcatwalk.json",
+          "src/main/java/net/mcreator/industry_cubed/block/YellowrustedsolidcatwalkBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Yellowweatheredcatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "yellowweatheredcatwalk",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/YellowweatheredcatwalkBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/yellowweatheredcatwalk.json",
+          "src/main/resources/assets/industry_cubed/blockstates/yellowweatheredcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/item/yellowweatheredcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/block/yellowweatheredcatwalk.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Yellowrustedcatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "yellowrustedcatwalk",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/yellowrustedcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/item/yellowrustedcatwalk.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/yellowrustedcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/block/yellowrustedcatwalk.json",
+          "src/main/java/net/mcreator/industry_cubed/block/YellowrustedcatwalkBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Whitecatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "whitecatwalk",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/WhitecatwalkBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/whitecatwalk.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/whitecatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/item/whitecatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/block/whitecatwalk.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Whiteweatheredcatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "whiteweatheredcatwalk",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/whiteweatheredcatwalk.json",
+          "src/main/resources/assets/industry_cubed/blockstates/whiteweatheredcatwalk.json",
+          "src/main/java/net/mcreator/industry_cubed/block/WhiteweatheredcatwalkBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/whiteweatheredcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/block/whiteweatheredcatwalk.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Whiterustedcatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "whiterustedcatwalk",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/whiterustedcatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/block/whiterustedcatwalk.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/whiterustedcatwalk.json",
+          "src/main/resources/assets/industry_cubed/blockstates/whiterustedcatwalk.json",
+          "src/main/java/net/mcreator/industry_cubed/block/WhiterustedcatwalkBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Framelessgrating",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "framelessgrating",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/framelessgrating.json",
+          "src/main/resources/assets/industry_cubed/blockstates/framelessgrating.json",
+          "src/main/resources/assets/industry_cubed/models/block/framelessgrating.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/framelessgrating.json",
+          "src/main/java/net/mcreator/industry_cubed/block/FramelessgratingBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Weatheredframelessgrating",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "weatheredframelessgrating",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/WeatheredframelessgratingBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/weatheredframelessgrating.json",
+          "src/main/resources/assets/industry_cubed/blockstates/weatheredframelessgrating.json",
+          "src/main/resources/assets/industry_cubed/models/item/weatheredframelessgrating.json",
+          "src/main/resources/assets/industry_cubed/models/block/weatheredframelessgrating.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Rustedframelessgrating",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rustedframelessgrating",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/rustedframelessgrating.json",
+          "src/main/resources/assets/industry_cubed/models/item/rustedframelessgrating.json",
+          "src/main/java/net/mcreator/industry_cubed/block/RustedframelessgratingBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/rustedframelessgrating.json",
+          "src/main/resources/assets/industry_cubed/blockstates/rustedframelessgrating.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Turquoiserailing",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "turquoiserailing",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/turquoiserailing.json",
+          "src/main/resources/assets/industry_cubed/blockstates/turquoiserailing.json",
+          "src/main/resources/assets/industry_cubed/models/block/turquoiserailing.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/turquoiserailing.json",
+          "src/main/java/net/mcreator/industry_cubed/block/TurquoiserailingBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/turquoise_railings"
+    },
+    {
+      "name": "Turquoiserailing2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "turquoiserailing_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/turquoiserailing_2.json",
+          "src/main/resources/assets/industry_cubed/blockstates/turquoiserailing_2.json",
+          "src/main/resources/assets/industry_cubed/models/item/turquoiserailing_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/turquoiserailing_2.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Turquoiserailing2Block.java"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/turquoise_railings"
+    },
+    {
+      "name": "Turquoiserailing3",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "turquoiserailing_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/turquoiserailing_3.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Turquoiserailing3Block.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/turquoiserailing_3.json",
+          "src/main/resources/assets/industry_cubed/blockstates/turquoiserailing_3.json",
+          "src/main/resources/assets/industry_cubed/models/block/turquoiserailing_3.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/turquoise_railings"
+    },
+    {
+      "name": "Concretecatwalk",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "concretecatwalk",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/concretecatwalk.json",
+          "src/main/resources/assets/industry_cubed/models/item/concretecatwalk.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/concretecatwalk.json",
+          "src/main/java/net/mcreator/industry_cubed/block/ConcretecatwalkBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/concretecatwalk.json"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Gantryrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantryrail",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/GantryrailBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/gantryrail.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/gantryrail.json",
+          "src/main/resources/assets/industry_cubed/models/item/gantryrail.json",
+          "src/main/resources/assets/industry_cubed/blockstates/gantryrail.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/turquoise_railings"
+    },
+    {
+      "name": "Framelessgantryrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "framelessgantryrail",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/framelessgantryrail.json",
+          "src/main/resources/assets/industry_cubed/blockstates/framelessgantryrail.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/framelessgantryrail.json",
+          "src/main/java/net/mcreator/industry_cubed/block/FramelessgantryrailBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/framelessgantryrail.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/turquoise_railings"
+    },
+    {
+      "name": "Concreteplatform",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "concreteplatform",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/concreteplatform.json",
+          "src/main/resources/assets/industry_cubed/blockstates/concreteplatform.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/concreteplatform.json",
+          "src/main/resources/assets/industry_cubed/models/block/concreteplatform.json",
+          "src/main/java/net/mcreator/industry_cubed/block/ConcreteplatformBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/catwalks"
+    },
+    {
+      "name": "Test4OnBlockRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "test_4_on_block_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/Test4OnBlockRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/doors"
+    },
+    {
+      "name": "Doorswingl",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "doorswingl",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/doorswingl_1.json",
+          "src/main/resources/assets/industry_cubed/blockstates/doorswingl.json",
+          "src/main/resources/assets/industry_cubed/models/block/doorswingl_0.json",
+          "src/main/java/net/mcreator/industry_cubed/block/DoorswinglBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/doorswingl.json",
+          "src/main/resources/assets/industry_cubed/models/item/doorswingl.json",
+          "src/main/resources/assets/industry_cubed/models/block/doorswingl.json"
+        ]
+      },
+      "path": "~/doors"
+    },
+    {
+      "name": "Doorswingr",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "doorswingr",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/DoorswingrBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/doorswingr_1.json",
+          "src/main/resources/assets/industry_cubed/models/item/doorswingr.json",
+          "src/main/resources/assets/industry_cubed/blockstates/doorswingr.json",
+          "src/main/resources/assets/industry_cubed/models/block/doorswingr.json",
+          "src/main/resources/assets/industry_cubed/models/block/doorswingr_0.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/doorswingr.json"
+        ]
+      },
+      "path": "~/doors"
+    },
+    {
+      "name": "Dynamicconcrete",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dynamicconcrete",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_4.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_20.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_1.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_26.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_15.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_12.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_23.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_31.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_25.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/dynamicconcrete.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_28.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_9.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_17.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_18.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_22.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_14.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_29.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_5.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_30.json",
+          "src/main/resources/assets/industry_cubed/blockstates/dynamicconcrete.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_11.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_16.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_19.json",
+          "src/main/java/net/mcreator/industry_cubed/block/DynamicconcreteBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_13.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_10.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_8.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_3.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_6.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_0.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_27.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_21.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_24.json",
+          "src/main/resources/assets/industry_cubed/models/item/dynamicconcrete.json",
+          "src/main/resources/assets/industry_cubed/models/block/dynamicconcrete_7.json"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "Concretesaturation",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "concretesaturation",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/ConcretesaturationProcedure.java"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "Whenentitywalksonblock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "whenentitywalksonblock",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/WhenentitywalksonblockProcedure.java"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "Evilwater",
+      "type": "fluid",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "evilwater",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/evilwater.json",
+          "src/main/resources/assets/industry_cubed/models/item/evilwater_bucket.json",
+          "src/main/resources/assets/industry_cubed/models/block/evilwater.json",
+          "src/main/java/net/mcreator/industry_cubed/item/EvilwaterItem.java",
+          "src/main/java/net/mcreator/industry_cubed/fluid/types/EvilwaterFluidType.java",
+          "src/main/java/net/mcreator/industry_cubed/block/EvilwaterBlock.java",
+          "src/main/java/net/mcreator/industry_cubed/fluid/EvilwaterFluid.java"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "Liquidplaid",
+      "type": "fluid",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "liquidplaid",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/liquidplaid_bucket.json",
+          "src/main/java/net/mcreator/industry_cubed/block/LiquidplaidBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/liquidplaid.json",
+          "src/main/java/net/mcreator/industry_cubed/fluid/types/LiquidplaidFluidType.java",
+          "src/main/resources/assets/industry_cubed/blockstates/liquidplaid.json",
+          "src/main/java/net/mcreator/industry_cubed/item/LiquidplaidItem.java",
+          "src/main/java/net/mcreator/industry_cubed/fluid/LiquidplaidFluid.java"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "Plaidmania",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plaidmania",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/potion/PlaidmaniaMobEffect.java"
+        ]
+      },
+      "path": "~/plaid_procedures"
+    },
+    {
+      "name": "Plaid",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plaid",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/client/screens/PlaidOverlay.java"
+        ]
+      },
+      "path": "~/plaid_procedures"
+    },
+    {
+      "name": "PlaidDisplayOverlayIngame",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plaid_display_overlay_ingame",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/PlaidDisplayOverlayIngameProcedure.java"
+        ],
+        "return_type": "logic"
+      },
+      "path": "~/plaid_procedures"
+    },
+    {
+      "name": "Plaidmanialogic",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plaidmanialogic",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "skyRenderEvent",
+            "type": "skyRenderEvent"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/PlaidmanialogicProcedure.java"
+        ]
+      },
+      "path": "~/plaid_procedures"
+    },
+    {
+      "name": "Plaidat",
+      "type": "attribute",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plaidat",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/plaid_procedures"
+    },
+    {
+      "name": "Plaidmanialogic2",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plaidmanialogic_2",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "fogRenderEvent",
+            "type": "fogRenderEvent"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/Plaidmanialogic2Procedure.java"
+        ]
+      },
+      "path": "~/plaid_procedures"
+    },
+    {
+      "name": "PlaidmaniaEffectStartedapplied",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plaidmania_effect_startedapplied",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/PlaidmaniaEffectStartedappliedProcedure.java"
+        ]
+      },
+      "path": "~/plaid_procedures"
+    },
+    {
+      "name": "Invisible",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "invisible",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/client/particle/InvisibleParticle.java",
+          "src/main/resources/assets/industry_cubed/particles/invisible.json"
+        ]
+      },
+      "path": "~/plaid_procedures"
+    },
+    {
+      "name": "Blockofplaid",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blockofplaid",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/blockofplaid.json",
+          "src/main/java/net/mcreator/industry_cubed/block/BlockofplaidBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/blockofplaid.json",
+          "src/main/resources/assets/industry_cubed/models/block/blockofplaid.json",
+          "src/main/resources/assets/industry_cubed/models/item/blockofplaid.json"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "LiquidplaidNeighbourBlockChanges",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "liquidplaid_neighbour_block_changes",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/LiquidplaidNeighbourBlockChangesProcedure.java"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "CKBhydroelectricturbine",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ck_bhydroelectricturbine",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/ck_bhydroelectricturbine.json",
+          "src/main/resources/assets/industry_cubed/models/block/ck_bhydroelectricturbine.json",
+          "src/main/resources/assets/industry_cubed/models/item/ck_bhydroelectricturbine.json",
+          "src/main/resources/assets/industry_cubed/blockstates/ck_bhydroelectricturbine.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CKBhydroelectricturbineBlock.java",
+          "src/main/java/net/mcreator/industry_cubed/block/entity/CKBhydroelectricturbineBlockEntity.java"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "Rpmprocedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rpmprocedure",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/RpmprocedureProcedure.java"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "Tickprocedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tickprocedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/TickprocedureProcedure.java"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "Pipe",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pipe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/PipeBlock.java",
+          "src/main/java/net/mcreator/industry_cubed/block/entity/PipeBlockEntity.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/pipe.json",
+          "src/main/resources/assets/industry_cubed/blockstates/pipe.json",
+          "src/main/resources/assets/industry_cubed/models/item/pipe.json",
+          "src/main/resources/assets/industry_cubed/models/block/pipe.json"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "PipeOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pipe_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/PipeOnTickUpdateProcedure.java"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "BufferOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "buffer_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/BufferOnTickUpdateProcedure.java"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "Buffer",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "buffer",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/buffer_0.json",
+          "src/main/resources/assets/industry_cubed/blockstates/buffer.json",
+          "src/main/resources/assets/industry_cubed/models/block/buffer_1.json",
+          "src/main/resources/assets/industry_cubed/models/item/buffer.json",
+          "src/main/resources/assets/industry_cubed/models/block/buffer.json",
+          "src/main/java/net/mcreator/industry_cubed/block/BufferBlock.java",
+          "src/main/java/net/mcreator/industry_cubed/block/entity/BufferBlockEntity.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/buffer.json"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "CKBhydroelectricturbineBlockAdded",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ck_bhydroelectricturbine_block_added",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/CKBhydroelectricturbineBlockAddedProcedure.java"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "CKBhydroelectricturbineBlockDestroyedByPlayer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ck_bhydroelectricturbine_block_destroyed_by_player",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/CKBhydroelectricturbineBlockDestroyedByPlayerProcedure.java"
+        ]
+      },
+      "path": "~/active_industrial_components"
+    },
+    {
+      "name": "Orangejuice",
+      "type": "fluid",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "orangejuice",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/OrangejuiceBlock.java",
+          "src/main/java/net/mcreator/industry_cubed/item/OrangejuiceItem.java",
+          "src/main/resources/assets/industry_cubed/blockstates/orangejuice.json",
+          "src/main/resources/assets/industry_cubed/models/block/orangejuice.json",
+          "src/main/java/net/mcreator/industry_cubed/fluid/types/OrangejuiceFluidType.java",
+          "src/main/resources/assets/industry_cubed/models/item/orangejuice_bucket.json",
+          "src/main/java/net/mcreator/industry_cubed/fluid/OrangejuiceFluid.java"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "OrangejuiceentityNaturalEntitySpawningCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "orangejuiceentity_natural_entity_spawning_condition",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/OrangejuiceentityNaturalEntitySpawningConditionProcedure.java"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "Orangejuiceentity",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "orangejuiceentity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/client/renderer/OrangejuiceentityRenderer.java",
+          "src/main/java/net/mcreator/industry_cubed/entity/OrangejuiceentityEntity.java",
+          "src/main/resources/data/industry_cubed/neoforge/biome_modifier/orangejuiceentity_biome_modifier.json",
+          "src/main/resources/assets/industry_cubed/models/item/orangejuiceentity_spawn_egg.json"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "Goofyahhitems",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "goofyahhitems",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "Cabin",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cabin",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/cabin.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CabinBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/cabin.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/cabin.json",
+          "src/main/resources/assets/industry_cubed/blockstates/cabin.json"
+        ]
+      }
+    },
+    {
+      "name": "Cabincorner",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cabincorner",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/cabincorner.json",
+          "src/main/resources/assets/industry_cubed/models/block/cabincorner.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/cabincorner.json",
+          "src/main/resources/assets/industry_cubed/models/item/cabincorner.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CabincornerBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Banister1",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banister_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/banister_1.json",
+          "src/main/resources/assets/industry_cubed/blockstates/banister_1.json",
+          "src/main/resources/assets/industry_cubed/models/block/banister_1.json",
+          "src/main/java/net/mcreator/industry_cubed/block/Banister1Block.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/banister_1.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/turquoise_railings"
+    },
+    {
+      "name": "Concretestair",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "concretestair",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/concretestair.json",
+          "src/main/java/net/mcreator/industry_cubed/block/ConcretestairBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/concretestair.json",
+          "src/main/resources/assets/industry_cubed/blockstates/concretestair.json",
+          "src/main/resources/assets/industry_cubed/models/block/concretestair.json"
+        ]
+      },
+      "path": "~/Hazard Protection/stairs"
+    },
+    {
+      "name": "Concretemarkedstair",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "concretemarkedstair",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/concretemarkedstair.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/concretemarkedstair.json",
+          "src/main/resources/assets/industry_cubed/blockstates/concretemarkedstair.json",
+          "src/main/resources/assets/industry_cubed/models/item/concretemarkedstair.json",
+          "src/main/java/net/mcreator/industry_cubed/block/ConcretemarkedstairBlock.java"
+        ]
+      },
+      "path": "~/Hazard Protection/stairs"
+    },
+    {
+      "name": "Marketableplushiekmy",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "marketableplushiekmy",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/marketableplushiekmy.json",
+          "src/main/resources/assets/industry_cubed/models/block/marketableplushiekmy.json",
+          "src/main/java/net/mcreator/industry_cubed/block/MarketableplushiekmyBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/marketableplushiekmy.json",
+          "src/main/resources/assets/industry_cubed/blockstates/marketableplushiekmy.json"
+        ]
+      },
+      "path": "~/plushies"
+    },
+    {
+      "name": "Plushies",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plushies",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/plushies"
+    },
+    {
+      "name": "Marketableplushieverid",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "marketableplushieverid",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/marketableplushieverid.json",
+          "src/main/java/net/mcreator/industry_cubed/block/MarketableplushieveridBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/marketableplushieverid.json",
+          "src/main/resources/assets/industry_cubed/models/block/marketableplushieverid.json",
+          "src/main/resources/assets/industry_cubed/models/item/marketableplushieverid.json"
+        ]
+      },
+      "path": "~/plushies"
+    },
+    {
+      "name": "Plush",
+      "type": "itemextension",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plush",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/plushies"
+    },
+    {
+      "name": "Publicsafetyrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "publicsafetyrail",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/PublicsafetyrailBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/publicsafetyrail.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/publicsafetyrail.json",
+          "src/main/resources/assets/industry_cubed/blockstates/publicsafetyrail.json",
+          "src/main/resources/assets/industry_cubed/models/block/publicsafetyrail.json"
+        ]
+      },
+      "path": "~/Hazard Protection/railings/turquoise_railings/Public_safety_rail"
+    },
+    {
+      "name": "Rampbase",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rampbase",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/rampbase.json",
+          "src/main/resources/assets/industry_cubed/blockstates/rampbase.json",
+          "src/main/resources/assets/industry_cubed/models/block/rampbase_7.json",
+          "src/main/resources/assets/industry_cubed/models/item/rampbase.json",
+          "src/main/resources/assets/industry_cubed/models/block/rampbase_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/rampbase_5.json",
+          "src/main/java/net/mcreator/industry_cubed/block/RampbaseBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/rampbase_0.json",
+          "src/main/resources/assets/industry_cubed/models/block/rampbase_3.json",
+          "src/main/resources/assets/industry_cubed/models/block/rampbase.json",
+          "src/main/resources/assets/industry_cubed/models/block/rampbase_4.json",
+          "src/main/resources/assets/industry_cubed/models/block/rampbase_6.json",
+          "src/main/resources/assets/industry_cubed/models/block/rampbase_1.json"
+        ]
+      },
+      "path": "~/accessability"
+    },
+    {
+      "name": "Structuralbase",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "structuralbase",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/StructuralbaseBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/structuralbase.json",
+          "src/main/resources/assets/industry_cubed/blockstates/structuralbase.json",
+          "src/main/resources/assets/industry_cubed/models/item/structuralbase.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/structuralbase.json"
+        ]
+      },
+      "path": "~/accessability"
+    },
+    {
+      "name": "Ramprail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ramprail",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/ramprail_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/ramprail_6.json",
+          "src/main/resources/assets/industry_cubed/models/block/ramprail_3.json",
+          "src/main/resources/assets/industry_cubed/models/block/ramprail_5.json",
+          "src/main/resources/assets/industry_cubed/models/block/ramprail_0.json",
+          "src/main/resources/assets/industry_cubed/models/block/ramprail_1.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/ramprail.json",
+          "src/main/resources/assets/industry_cubed/models/block/ramprail_7.json",
+          "src/main/resources/assets/industry_cubed/models/item/ramprail.json",
+          "src/main/resources/assets/industry_cubed/blockstates/ramprail.json",
+          "src/main/resources/assets/industry_cubed/models/block/ramprail.json",
+          "src/main/java/net/mcreator/industry_cubed/block/RamprailBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/ramprail_4.json"
+        ]
+      },
+      "path": "~/accessability"
+    },
+    {
+      "name": "Archrail",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "archrail",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/ArchrailBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/archrail.json",
+          "src/main/resources/assets/industry_cubed/blockstates/archrail.json",
+          "src/main/resources/assets/industry_cubed/models/block/archrail.json",
+          "src/main/resources/assets/industry_cubed/models/item/archrail.json"
+        ]
+      },
+      "path": "~/accessability"
+    },
+    {
+      "name": "Archrail2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "archrail_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/Archrail2Block.java",
+          "src/main/resources/assets/industry_cubed/models/item/archrail_2.json",
+          "src/main/resources/assets/industry_cubed/blockstates/archrail_2.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/archrail_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/archrail_2.json"
+        ]
+      },
+      "path": "~/accessability"
+    },
+    {
+      "name": "Lockablecasing",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lockablecasing",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/lockablecasing.json",
+          "src/main/resources/assets/industry_cubed/models/block/lockablecasing.json",
+          "src/main/resources/assets/industry_cubed/models/block/lockablecasing_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/lockablecasing_3.json",
+          "src/main/java/net/mcreator/industry_cubed/block/entity/LockablecasingBlockEntity.java",
+          "src/main/resources/assets/industry_cubed/models/item/lockablecasing.json",
+          "src/main/resources/assets/industry_cubed/blockstates/lockablecasing.json",
+          "src/main/resources/assets/industry_cubed/models/block/lockablecasing_1.json",
+          "src/main/java/net/mcreator/industry_cubed/block/LockablecasingBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/lockablecasing_0.json"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "LockablecasingOnBlockRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lockablecasing_on_block_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/LockablecasingOnBlockRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "Wrenchchan",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wrenchchan",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/item/wrenchchan.json",
+          "src/main/java/net/mcreator/industry_cubed/item/WrenchchanItem.java"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "RampbaseOnBlockRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rampbase_on_block_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/RampbaseOnBlockRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/accessability"
+    },
+    {
+      "name": "Casingege",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "casingege",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/casingege.json",
+          "src/main/resources/assets/industry_cubed/models/item/casingege.json",
+          "src/main/resources/assets/industry_cubed/models/block/casingege.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CasingegeBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/casingege_0.json",
+          "src/main/resources/assets/industry_cubed/blockstates/casingege.json",
+          "src/main/resources/assets/industry_cubed/models/block/casingege_1.json"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "TestingblockOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "testingblock_on_tick_update",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/TestingblockOnTickUpdateProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Testingblock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "testingblock",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/testingblock.json",
+          "src/main/java/net/mcreator/industry_cubed/block/TestingblockBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/testingblock.json",
+          "src/main/resources/assets/industry_cubed/models/block/testingblock.json",
+          "src/main/resources/assets/industry_cubed/models/item/testingblock.json"
+        ]
+      }
+    },
+    {
+      "name": "Signtest",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "signtest",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/SigntestProcedure.java"
+        ]
+      },
+      "path": "~/Hazard Protection/electrical panel shrouds"
+    },
+    {
+      "name": "Drainactor",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "drainactor",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/DrainactorProcedure.java"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "Fluidactor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fluidactor",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/fluidactor.json",
+          "src/main/resources/assets/industry_cubed/models/item/fluidactor.json",
+          "src/main/resources/assets/industry_cubed/blockstates/fluidactor.json",
+          "src/main/resources/assets/industry_cubed/models/block/fluidactor.json",
+          "src/main/java/net/mcreator/industry_cubed/block/FluidactorBlock.java"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "Drain",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "drain",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/DrainBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/drain.json",
+          "src/main/resources/assets/industry_cubed/blockstates/drain.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/drain.json",
+          "src/main/resources/assets/industry_cubed/models/block/drain.json"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "DrainOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "drain_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/DrainOnTickUpdateProcedure.java"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "Seed",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "seed",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/seed.json",
+          "src/main/resources/assets/industry_cubed/blockstates/seed.json",
+          "src/main/resources/assets/industry_cubed/models/item/seed.json",
+          "src/main/java/net/mcreator/industry_cubed/block/SeedBlock.java",
+          "src/main/resources/assets/industry_cubed/models/block/seed.json"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "SeedOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "seed_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/SeedOnTickUpdateProcedure.java"
+        ]
+      },
+      "path": "~/goofy_ahh items"
+    },
+    {
+      "name": "PipyOnBlockRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pipy_on_block_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/PipyOnBlockRightclickedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Pipy",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pipy",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/blockstates/pipy.json",
+          "src/main/java/net/mcreator/industry_cubed/block/PipyBlock.java",
+          "src/main/java/net/mcreator/industry_cubed/block/entity/PipyBlockEntity.java",
+          "src/main/resources/assets/industry_cubed/models/block/pipy.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/pipy.json",
+          "src/main/resources/assets/industry_cubed/models/item/pipy.json"
+        ]
+      }
+    },
+    {
+      "name": "Penstockgate",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "penstockgate",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_6.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_15.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/penstockgate.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_9.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_12.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_3.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_0.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_2.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_11.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_8.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_5.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_16.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_14.json",
+          "src/main/java/net/mcreator/industry_cubed/block/PenstockgateBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/penstockgate.json",
+          "src/main/resources/assets/industry_cubed/blockstates/penstockgate.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_4.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_7.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_13.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_1.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgate_10.json"
+        ]
+      }
+    },
+    {
+      "name": "Penstockgatewinch",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "penstockgatewinch",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/block/PenstockgatewinchBlock.java",
+          "src/main/resources/assets/industry_cubed/models/item/penstockgatewinch.json",
+          "src/main/resources/assets/industry_cubed/models/block/penstockgatewinch.json",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/penstockgatewinch.json",
+          "src/main/resources/assets/industry_cubed/blockstates/penstockgatewinch.json"
+        ]
+      }
+    },
+    {
+      "name": "CKBpenstockgatewinch",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ck_bpenstockgatewinch",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/industry_cubed/loot_table/blocks/ck_bpenstockgatewinch.json",
+          "src/main/resources/assets/industry_cubed/models/block/ck_bpenstockgatewinch.json",
+          "src/main/resources/assets/industry_cubed/models/item/ck_bpenstockgatewinch.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CKBpenstockgatewinchBlock.java",
+          "src/main/resources/assets/industry_cubed/blockstates/ck_bpenstockgatewinch.json"
+        ]
+      }
+    },
+    {
+      "name": "CKBpenstockgatewinchOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ck_bpenstockgatewinch_on_tick_update",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/CKBpenstockgatewinchOnTickUpdateProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Penstockgaterotation",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "penstockgaterotation",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/industry_cubed/procedures/PenstockgaterotationProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CKBpenstockgate",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ck_bpenstockgate",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/industry_cubed/models/block/ck_bpenstockgate.json",
+          "src/main/java/net/mcreator/industry_cubed/block/entity/CKBpenstockgateBlockEntity.java",
+          "src/main/resources/assets/industry_cubed/models/item/ck_bpenstockgate.json",
+          "src/main/resources/assets/industry_cubed/blockstates/ck_bpenstockgate.json",
+          "src/main/java/net/mcreator/industry_cubed/block/CKBpenstockgateBlock.java",
+          "src/main/resources/data/industry_cubed/loot_table/blocks/ck_bpenstockgate.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "plaid",
+      "type": "number",
+      "scope": "player_lifetime",
+      "value": "0.0"
+    },
+    {
+      "name": "wave_count",
+      "type": "number",
+      "scope": "world",
+      "value": "0.0"
+    }
+  ],
+  "sound_elements": [
+    {
+      "name": "woo",
+      "files": [
+        "woo"
+      ],
+      "category": "block",
+      "subtitle": ""
+    }
+  ],
+  "tag_elements": {
+    "BLOCKS:minecraft:slabs": [
+      "~Freshplating@CUSTOM:Freshplating",
+      "~Rusteddiamondplating@CUSTOM:Rusteddiamondplating",
+      "~CleanroomFloor@CUSTOM:CleanroomFloor"
+    ],
+    "BLOCKS:minecraft:climbable": [
+      "~Concretemarkedstair@CUSTOM:Concretemarkedstair",
+      "~Concretestair@CUSTOM:Concretestair",
+      "~Catwalkstair9@CUSTOM:Catwalkstair9",
+      "~Catwalkstair8@CUSTOM:Catwalkstair8",
+      "~Catwalkstair7@CUSTOM:Catwalkstair7",
+      "~Catwalkstair6@CUSTOM:Catwalkstair6",
+      "~Catwalkstair5@CUSTOM:Catwalkstair5",
+      "~Catwalkstair4@CUSTOM:Catwalkstair4",
+      "~Catwalkstair3@CUSTOM:Catwalkstair3",
+      "~Catwalkstair2@CUSTOM:Catwalkstair2",
+      "~Catwalkstairs@CUSTOM:Catwalkstairs"
+    ],
+    "BLOCKS:minecraft:replaceable": [
+      "~Orangejuice@CUSTOM:Orangejuice",
+      "~Liquidplaid@CUSTOM:Liquidplaid",
+      "~Evilwater@CUSTOM:Evilwater"
+    ],
+    "ENTITIES:minecraft:aquatic": [
+      "~Orangejuiceentity@CUSTOM:Orangejuiceentity"
+    ],
+    "ITEMS:minecraft:meat": [
+      "~Wrenchchan@CUSTOM:Wrenchchan"
+    ]
+  },
+  "tab_element_order": {
+    "CUSTOM:Industrial": [
+      "IBM1400Controller",
+      "NSR1501",
+      "NSRConsole",
+      "CleanroomFloor",
+      "Lateralgrating",
+      "Threshold",
+      "Gateshroud",
+      "Liftarm",
+      "Catwalkstairs",
+      "Catwalkstair2",
+      "Catwalkstair3",
+      "Catwalkstair4",
+      "Catwalkstair5",
+      "Catwalkstair6",
+      "Catwalkstair7",
+      "Catwalkstair8",
+      "Catwalkstair9",
+      "Catwalk",
+      "Forgottensolidcatwalk",
+      "Forgottengratedcatwalk",
+      "Freshplating",
+      "Whitesolidcatwalk",
+      "Yellowsolidcatwalk",
+      "Rustedwhitesolidcatwalk",
+      "Greencatwalk",
+      "Yellowrustedsolidcatwalk",
+      "Yellowweatheredcatwalk",
+      "Yellowrustedcatwalk",
+      "Whitecatwalk",
+      "Whiteweatheredcatwalk",
+      "Whiterustedcatwalk",
+      "Framelessgrating",
+      "Weatheredframelessgrating",
+      "Rustedframelessgrating",
+      "Concretecatwalk",
+      "Concreteplatform",
+      "Doorswingl",
+      "Doorswingr",
+      "Dynamicconcrete",
+      "CKBhydroelectricturbine",
+      "Pipe",
+      "Concretestair",
+      "Concretemarkedstair"
+    ],
+    "CUSTOM:SafetyElements": [
+      "Lowhazardsafetyrail",
+      "Lowhazardsafetyrailstair",
+      "Lowhazardsafetyrailcap",
+      "Reghazardsafetyrail",
+      "Reghazardsafetyrailstair",
+      "Reghazardsafetyrailcap",
+      "Highvissafteyrail",
+      "Highvissafteyrailstair",
+      "Highvissafteyrailcap",
+      "Structuralrail",
+      "Structuralrailstair",
+      "Structuralrailcap",
+      "Pedestriansafteyrail",
+      "Pedestriansafteyrailstair",
+      "Pedestriansafteyrailcap",
+      "Fallprotectionrail",
+      "Fallprotectionrailcap",
+      "Corrosionresistantrailing",
+      "Corrosionresistantrailingstair",
+      "Corrosionresistantrailingcap",
+      "Decorativebanister",
+      "Decorativebanisterstair",
+      "Rustedrail",
+      "Rustedrailcap",
+      "Rustedrailstair",
+      "Rustedraildamaged",
+      "Rustedraildamaged2",
+      "Rustedraillayingdown",
+      "Safetyfencev2i",
+      "Safetyfencev2j",
+      "Safetyfencev2b",
+      "Safetyfencev2",
+      "Safetyfencev2c",
+      "Safetyfencev2d",
+      "Safetyfencev2e",
+      "Safetyfencev2f",
+      "Safetyfencev2g",
+      "Safetyfencev2h",
+      "Safetyfencev2k",
+      "Safetyfence",
+      "Safetyfenceyellow",
+      "Safetyfencerusted",
+      "Safetyfencemesh",
+      "Safetyfencenp",
+      "Safetymeshfencenp",
+      "Safetymeshfencevar",
+      "Safetymeshfencevar2",
+      "Safetymeshfencevar3",
+      "Safetyfencev2ka",
+      "Greenrail",
+      "Greenrail2",
+      "Greenrail3",
+      "Forgottenrailing",
+      "Forgottenrailing2",
+      "Forgottenrailing3",
+      "Turquoiserailing",
+      "Turquoiserailing2",
+      "Turquoiserailing3",
+      "Gantryrail",
+      "Framelessgantryrail",
+      "Post3",
+      "Ceepanelshroud",
+      "Post2",
+      "Boardshroud",
+      "Relaybox",
+      "Blankshroud",
+      "Electricalcabinetframe",
+      "RBlankshroudack",
+      "Monitorshroud",
+      "Rusteddiamondplating",
+      "Banister1",
+      "Publicsafetyrail",
+      "Lockablecasing",
+      "Rampbase",
+      "Ramprail",
+      "Casingege"
+    ],
+    "BUILDING_BLOCKS": [
+      "Cabin",
+      "Cabincorner",
+      "Structuralbase",
+      "Archrail",
+      "Archrail2",
+      "Testingblock",
+      "Fluidactor",
+      "Drain",
+      "Seed",
+      "Pipy",
+      "Penstockgate",
+      "Penstockgatewinch",
+      "CKBpenstockgatewinch",
+      "CKBpenstockgate"
+    ],
+    "CUSTOM:Goofyahhitems": [
+      "Evilwater",
+      "Blockofplaid",
+      "Liquidplaid",
+      "Orangejuice",
+      "Orangejuiceentity",
+      "Blockofimpendingdoom"
+    ]
+  },
+  "language_map": {
+    "en_us": {
+      "item_group.the_mod_of_all_time.industrial": "Industrial",
+      "block.the_mod_of_all_time.ibm_4100_controller": "IBM 1 4 0 0 Controller",
+      "block.the_mod_of_all_time.nsr_1501": "NSR 1501",
+      "block.the_mod_of_all_time.nsr_console": "NSR Console",
+      "block.the_mod_of_all_time.cleanroom_floor": "Cleanroom Floor",
+      "block.the_mod_of_all_time.lateralgrating": "Lateralgrating",
+      "block.the_mod_of_all_time.lowhazardsafetyrail": "Urban safetyrail",
+      "block.the_mod_of_all_time.reghazardsafetyrail": "Mid-hazard safetyrail",
+      "block.the_mod_of_all_time.highvissafteyrail": "High-Vis Safetyrail",
+      "block.the_mod_of_all_time.structuralrail": "Structural Railing",
+      "block.the_mod_of_all_time.reghazardsafetyrailcap": "Mid-hazard safetyrail cap",
+      "block.the_mod_of_all_time.highvissafteyrailcap": "High-Vis Safetyrail cap",
+      "block.the_mod_of_all_time.structuralrailcap": "Structural railing cap",
+      "block.the_mod_of_all_time.pedestriansafteyrail": "Pedestrian Railing",
+      "block.the_mod_of_all_time.pedestriansafteyrailcap": "Pedestrian Railing cap",
+      "block.the_mod_of_all_time.fallprotectionrail": "Fall Protection Rail",
+      "block.the_mod_of_all_time.fallprotectionrailcap": "Fall Protection Rail",
+      "block.the_mod_of_all_time.reghazardsafetyrailstair": "Mid-hazard safetyrail cap",
+      "block.the_mod_of_all_time.lowhazardsafetyrailstair": "Urban safetyrail",
+      "block.the_mod_of_all_time.lowhazardsafetyrailcap": "Urban safetyrail cap",
+      "block.the_mod_of_all_time.highvissafteyrailstair": "High-Vis Safetyrail cap",
+      "block.the_mod_of_all_time.structuralrailstair": "Structural banister",
+      "block.the_mod_of_all_time.pedestriansafteyrailstair": "Pedestrian Railing cap",
+      "block.the_mod_of_all_time.corrosionresistantrailing": "corrosion-resistant railing",
+      "block.the_mod_of_all_time.corrosionresistantrailingcap": "corrosion-resistant railing cap",
+      "block.the_mod_of_all_time.corrosionresistantrailingstair": "corrosion-resistant railing stair",
+      "block.the_mod_of_all_time.decorativebanister": "Decorative Banister",
+      "block.the_mod_of_all_time.decorativebanisterstair": "Decorative Stair Banister",
+      "block.the_mod_of_all_time.rustedrail": "Rusted Railing",
+      "block.the_mod_of_all_time.rustedrailcap": "Rusted Railing",
+      "block.the_mod_of_all_time.rustedrailstair": "Rusted Railing",
+      "item_group.the_mod_of_all_time.safety_elements": "Safety Elements",
+      "block.the_mod_of_all_time.rustedraildamaged": "Rusted Railing — damaged A",
+      "block.the_mod_of_all_time.rustedraildamaged_2": "Rusted Railing – damaged B",
+      "block.the_mod_of_all_time.rustedraillayingdown": "Rusted Railing – damaged C",
+      "block.the_mod_of_all_time.threshold": "Threshold",
+      "block.the_mod_of_all_time.gateshroud": "Threshold",
+      "block.the_mod_of_all_time.liftarm": "Threshold",
+      "block.the_mod_of_all_time.post_2": "Large fence post",
+      "block.the_mod_of_all_time.post_3": "Small fence post",
+      "block.the_mod_of_all_time.ceepanelshroud": "Cee panel shroud",
+      "block.the_mod_of_all_time.boardshroud": "Panel shroud — switchboard",
+      "block.the_mod_of_all_time.relaybox": "voltworks panel shroud",
+      "block.the_mod_of_all_time.safetyfencev_2b": "Safety Fence — V2",
+      "block.the_mod_of_all_time.safetyfencev_2_a": "Safety Fence — V2",
+      "block.the_mod_of_all_time.safetyfencev_2c": "Safety Fence — V2",
+      "block.the_mod_of_all_time.safetyfencev_2d": "Safety Fence — V2",
+      "block.the_mod_of_all_time.safetyfencev_2e": "Safety Fence — V2",
+      "block.the_mod_of_all_time.safetyfencev_2f": "Safety Fence — V2",
+      "block.the_mod_of_all_time.safetyfencev_2g": "Safety Fence — V2",
+      "block.the_mod_of_all_time.safetyfencev_2h": "Safety Fence — V2",
+      "block.the_mod_of_all_time.safetyfencev_2i": "Safety Fence — V2",
+      "block.the_mod_of_all_time.safetyfencev_2j": "Safety Fence — V2",
+      "block.the_mod_of_all_time.safetyfencev_2k": "Safety Fence — V2",
+      "block.the_mod_of_all_time.legacyfence1": "The original safety-fence",
+      "block.the_mod_of_all_time.legacyfence2": "Classic yellow fence",
+      "block.the_mod_of_all_time.legacyfence3": "Classic rusty safety fence",
+      "block.the_mod_of_all_time.legacyfence4": "Classic mesh safety fence",
+      "block.the_mod_of_all_time.legacyfence6": "Classic postless mesh safety fence",
+      "block.the_mod_of_all_time.legacyfence5": "Classic postless safety fence",
+      "block.the_mod_of_all_time.legacyfence7": "classic mesh safety fence",
+      "block.the_mod_of_all_time.legacyfence8": "classic postless mesh safety fence — offset",
+      "block.the_mod_of_all_time.legacyfence9": "prototype safety fence",
+      "block.the_mod_of_all_time.blankshroud": "voltworks panel shroud",
+      "block.the_mod_of_all_time.electricalcabinetframe": "voltworks panel shroud",
+      "block.the_mod_of_all_time.blank_rack_shroud": "rack shroud",
+      "block.the_mod_of_all_time.safetyfencev_2ka": "Safety Fence — V2",
+      "block.the_mod_of_all_time.monitorshroud": "Monitor shroud",
+      "block.the_mod_of_all_time.blockofimpendingdoom": "Block of impending doom",
+      "block.the_mod_of_all_time.catwalk": "Yellow catwalk",
+      "block.the_mod_of_all_time.catwalk_stair": "Catwalk stairs",
+      "block.the_mod_of_all_time.catwalkstair_2": "Catwalk stairs",
+      "block.the_mod_of_all_time.catwalkstair_3": "Catwalk stairs",
+      "block.the_mod_of_all_time.catwalkstair_4": "Catwalk stairs",
+      "block.the_mod_of_all_time.catwalkstair_5": "Catwalk stairs",
+      "block.the_mod_of_all_time.catwalkstair_6": "Catwalk stairs",
+      "block.the_mod_of_all_time.catwalkstair_7": "Catwalk stairs",
+      "block.the_mod_of_all_time.catwalkstair_8": "Catwalk stairs",
+      "block.the_mod_of_all_time.catwalkstair_9": "Catwalk stairs",
+      "block.the_mod_of_all_time.rusteddiamondplating": "forgotten plating",
+      "block.the_mod_of_all_time.forgottensolidcatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.forgottengratedcatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.freshplating": "Catwalk stairs",
+      "block.the_mod_of_all_time.whitesolidcatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.yellowsolidcatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.rustedwhitesolidcatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.greencatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.greenrail": "Green railing",
+      "block.the_mod_of_all_time.forgottenrailing": "Forgotten_railing",
+      "block.the_mod_of_all_time.greenrail_2": "Structural Railing",
+      "block.the_mod_of_all_time.greenrail_3": "Structural Railing",
+      "block.the_mod_of_all_time.forgottenrailing_2": "Forgotten banister",
+      "block.the_mod_of_all_time.forgottenrailing_3": "Forgotten cap",
+      "block.the_mod_of_all_time.yellowrustedsolidcatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.yellowweatheredcatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.yellowrustedcatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.whitecatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.whiteweatheredcatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.whiterustedcatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.framelessgrating": "Catwalk stairs",
+      "block.the_mod_of_all_time.weatheredframelessgrating": "Catwalk stairs",
+      "block.the_mod_of_all_time.rustedframelessgrating": "Catwalk stairs",
+      "block.the_mod_of_all_time.turquoiserailing": "gantry_railing",
+      "block.the_mod_of_all_time.turquoiserailing_2": "gantry banister",
+      "block.the_mod_of_all_time.turquoiserailing_3": "Gantry Cap",
+      "block.the_mod_of_all_time.concretecatwalk": "Catwalk stairs",
+      "block.the_mod_of_all_time.gantryrail": "Gantry rail",
+      "block.the_mod_of_all_time.framelessgantryrail": "Frameless_gantry_rail",
+      "block.the_mod_of_all_time.concreteplatform": "Catwalk stairs",
+      "block.the_mod_of_all_time.doorswingl": "Laboratory Door — Left",
+      "block.the_mod_of_all_time.doorswingr": "Laboratory Door — Right",
+      "block.the_mod_of_all_time.dynamicconcrete": "Dynamicconcrete",
+      "block.the_mod_of_all_time.evilwater": "EVIL water",
+      "fluid_type.the_mod_of_all_time.evilwater": "EVIL water",
+      "item.the_mod_of_all_time.evilwater_bucket": "Evil water Bucket",
+      "fluid.the_mod_of_all_time.evilwater": "EVIL water",
+      "block.the_mod_of_all_time.liquidplaid": "Liquidplaid",
+      "item.the_mod_of_all_time.liquidplaid_bucket": "Bucket of plaid",
+      "fluid.the_mod_of_all_time.liquidplaid": "Liquidplaid",
+      "fluid_type.the_mod_of_all_time.liquidplaid": "Liquidplaid",
+      "effect.the_mod_of_all_time.plaidmania": "Plaidmania",
+      "attribute.the_mod_of_all_time.plaidat": "Plaidat",
+      "block.the_mod_of_all_time.blockofplaid": "Block of plaid",
+      "block.the_mod_of_all_time.ck_bhydroelectricturbine": "CK Bhydroelectricturbine",
+      "block.the_mod_of_all_time.pipe": "Pipe",
+      "subtitles.woo": "",
+      "block.the_mod_of_all_time.buffer": "Buffer",
+      "fluid.the_mod_of_all_time.orangejuice": "Orangejuice",
+      "block.the_mod_of_all_time.orangejuice": "Orangejuice",
+      "item.the_mod_of_all_time.orangejuice_bucket": "Bucket of Orange Juice",
+      "fluid_type.the_mod_of_all_time.orangejuice": "Orangejuice",
+      "item.the_mod_of_all_time.orangejuiceentity_spawn_egg": "Orangejuiceentity Spawn Egg",
+      "entity.the_mod_of_all_time.orangejuiceentity": "Orangejuiceentity",
+      "item_group.the_mod_of_all_time.goofyahhitems": "Goofyahhitems",
+      "block.the_mod_of_all_time.cabin": "Cabin",
+      "block.the_mod_of_all_time.cabincorner": "Cabin",
+      "block.the_mod_of_all_time.banister_1": "gantry banister",
+      "block.the_mod_of_all_time.concretestair": "DYNA-CRETE stair",
+      "block.the_mod_of_all_time.concretemarkedstair": "DYNA-CRETE marked stair",
+      "block.the_mod_of_all_time.marketableplushiekmy": "Kriminality\u0027s marketable plushie",
+      "item_group.the_mod_of_all_time.plushies": "Plushies",
+      "block.the_mod_of_all_time.marketableplushieverid": "Verid\u0027s marketable plushie",
+      "block.the_mod_of_all_time.publicsafetyrail": "gantry banister",
+      "block.the_mod_of_all_time.rampbase": "Ramp base",
+      "block.the_mod_of_all_time.structuralbase": "Structural base",
+      "block.the_mod_of_all_time.ramprail": "slope rail",
+      "block.the_mod_of_all_time.archrail": "Archrail",
+      "block.the_mod_of_all_time.archrail_2": "Archrail",
+      "item_group.industry_cubed.industrial": "Industrial",
+      "block.industry_cubed.ibm_4100_controller": "IBM 1 4 0 0 Controller",
+      "block.industry_cubed.nsr_1501": "NSR 1501",
+      "block.industry_cubed.nsr_console": "NSR Console",
+      "block.industry_cubed.cleanroom_floor": "Cleanroom Floor",
+      "block.industry_cubed.lateralgrating": "Lateralgrating",
+      "block.industry_cubed.lowhazardsafetyrail": "Urban safety-rail",
+      "block.industry_cubed.reghazardsafetyrail": "Mid-hazard safetyrail",
+      "block.industry_cubed.highvissafteyrail": "High-Vis Safetyrail",
+      "block.industry_cubed.structuralrail": "Structural safety-rail",
+      "block.industry_cubed.reghazardsafetyrailcap": "Mid-hazard safetyrail cap",
+      "block.industry_cubed.highvissafteyrailcap": "High-Vis Safetyrail cap",
+      "block.industry_cubed.structuralrailcap": "Structural safety-rail cap",
+      "block.industry_cubed.pedestriansafteyrail": "Pedestrian safety-rail",
+      "block.industry_cubed.pedestriansafteyrailcap": "Pedestrian safety-rail cap",
+      "block.industry_cubed.fallprotectionrail": "Fall Protection safety-rail",
+      "block.industry_cubed.fallprotectionrailcap": "Fall-protection safety-rail cap",
+      "block.industry_cubed.reghazardsafetyrailstair": "Mid-hazard sloped safety-rail",
+      "block.industry_cubed.lowhazardsafetyrailstair": "Urban sloped safety-rail",
+      "block.industry_cubed.lowhazardsafetyrailcap": "Urban safety-rail cap",
+      "block.industry_cubed.highvissafteyrailstair": "High-Vis sloped safety-rail",
+      "block.industry_cubed.structuralrailstair": "Structural sloped safety-rail",
+      "block.industry_cubed.pedestriansafteyrailstair": "Pedestrian safety-rail cap",
+      "block.industry_cubed.corrosionresistantrailing": "corrosion-resistant safety-rail",
+      "block.industry_cubed.corrosionresistantrailingcap": "corrosion-resistant safety-rail cap",
+      "block.industry_cubed.corrosionresistantrailingstair": "corrosion-resistant sloped safety-rail",
+      "block.industry_cubed.decorativebanister": "Decorative Banister",
+      "block.industry_cubed.decorativebanisterstair": "Decorative Sloped Banister",
+      "block.industry_cubed.rustedrail": "Rusted safety-rail",
+      "block.industry_cubed.rustedrailcap": "Rusty safety-rail cap",
+      "block.industry_cubed.rustedrailstair": "Rusted sloped safety-rail",
+      "item_group.industry_cubed.safety_elements": "Safety Elements",
+      "block.industry_cubed.rustedraildamaged": "Rusted Railing — damaged A",
+      "block.industry_cubed.rustedraildamaged_2": "Rusted Railing – damaged B",
+      "block.industry_cubed.rustedraillayingdown": "Rusted Railing – damaged C",
+      "block.industry_cubed.legacyfence1": "The original safety-fence",
+      "block.industry_cubed.legacyfence2": "Classic yellow fence",
+      "block.industry_cubed.legacyfence3": "Classic rusty safety fence",
+      "block.industry_cubed.legacyfence4": "Classic mesh safety fence",
+      "block.industry_cubed.legacyfence5": "Classic postless safety fence",
+      "block.industry_cubed.legacyfence6": "Classic postless mesh safety fence",
+      "block.industry_cubed.legacyfence7": "classic mesh safety fence",
+      "block.industry_cubed.legacyfence8": "classic postless mesh safety fence — offset",
+      "block.industry_cubed.threshold": "Threshold",
+      "block.industry_cubed.gateshroud": "Threshold",
+      "block.industry_cubed.liftarm": "Threshold",
+      "block.industry_cubed.legacyfence9": "prototype safety fence",
+      "block.industry_cubed.post_2": "Large fence post",
+      "block.industry_cubed.post_3": "Small fence post",
+      "block.industry_cubed.ceepanelshroud": "Cee panel shroud",
+      "block.industry_cubed.boardshroud": "Panel shroud — switchboard",
+      "block.industry_cubed.relaybox": "voltworks panel shroud",
+      "block.industry_cubed.safetyfencev_2_a": "Safety Fence — V2",
+      "block.industry_cubed.safetyfencev_2b": "Safety Fence — V2",
+      "block.industry_cubed.safetyfencev_2c": "Safety Fence — V2",
+      "block.industry_cubed.safetyfencev_2d": "Safety Fence — V2",
+      "block.industry_cubed.safetyfencev_2e": "Safety Fence — V2",
+      "block.industry_cubed.safetyfencev_2f": "Safety Fence — V2",
+      "block.industry_cubed.safetyfencev_2g": "Safety Fence — V2",
+      "block.industry_cubed.safetyfencev_2h": "Safety Fence — V2",
+      "block.industry_cubed.safetyfencev_2i": "Safety Fence — V2",
+      "block.industry_cubed.safetyfencev_2j": "Safety Fence — V2",
+      "block.industry_cubed.safetyfencev_2k": "Safety Fence — V2",
+      "block.industry_cubed.blankshroud": "voltworks panel shroud",
+      "block.industry_cubed.electricalcabinetframe": "voltworks panel shroud",
+      "block.industry_cubed.blank_rack_shroud": "rack shroud",
+      "block.industry_cubed.safetyfencev_2ka": "Safety Fence — V2",
+      "block.industry_cubed.monitorshroud": "Monitor shroud",
+      "block.industry_cubed.catwalk_stair": "Catwalk stairs",
+      "block.industry_cubed.blockofimpendingdoom": "Block of impending doom",
+      "block.industry_cubed.catwalk": "Yellow catwalk",
+      "block.industry_cubed.catwalkstair_2": "Catwalk stairs",
+      "block.industry_cubed.catwalkstair_3": "Catwalk stairs",
+      "block.industry_cubed.catwalkstair_4": "Catwalk stairs",
+      "block.industry_cubed.catwalkstair_5": "Catwalk stairs",
+      "block.industry_cubed.catwalkstair_6": "Catwalk stairs",
+      "block.industry_cubed.catwalkstair_7": "Catwalk stairs",
+      "block.industry_cubed.catwalkstair_8": "Catwalk stairs",
+      "block.industry_cubed.catwalkstair_9": "Catwalk stairs",
+      "block.industry_cubed.rusteddiamondplating": "forgotten plating",
+      "block.industry_cubed.forgottensolidcatwalk": "Catwalk stairs",
+      "block.industry_cubed.forgottengratedcatwalk": "Catwalk stairs",
+      "block.industry_cubed.freshplating": "Catwalk stairs",
+      "block.industry_cubed.whitesolidcatwalk": "Catwalk stairs",
+      "block.industry_cubed.yellowsolidcatwalk": "Catwalk stairs",
+      "block.industry_cubed.rustedwhitesolidcatwalk": "Catwalk stairs",
+      "block.industry_cubed.greencatwalk": "Catwalk stairs",
+      "block.industry_cubed.greenrail": "Environmentally-compliant railing",
+      "block.industry_cubed.forgottenrailing": "Forgotten Safety-rail",
+      "block.industry_cubed.greenrail_2": "Environmentally-compliant sloped railing",
+      "block.industry_cubed.greenrail_3": "Environmentally-compliant safety-rail",
+      "block.industry_cubed.forgottenrailing_2": "Forgotten sloped safety-rail",
+      "block.industry_cubed.forgottenrailing_3": "Forgotten safety-rail cap",
+      "block.industry_cubed.yellowrustedsolidcatwalk": "Catwalk stairs",
+      "block.industry_cubed.yellowweatheredcatwalk": "Catwalk stairs",
+      "block.industry_cubed.yellowrustedcatwalk": "Catwalk stairs",
+      "block.industry_cubed.whitecatwalk": "Catwalk stairs",
+      "block.industry_cubed.whiteweatheredcatwalk": "Catwalk stairs",
+      "block.industry_cubed.whiterustedcatwalk": "Catwalk stairs",
+      "block.industry_cubed.framelessgrating": "Catwalk stairs",
+      "block.industry_cubed.weatheredframelessgrating": "Catwalk stairs",
+      "block.industry_cubed.rustedframelessgrating": "Catwalk stairs",
+      "block.industry_cubed.turquoiserailing": "Gantry safety-rail",
+      "block.industry_cubed.turquoiserailing_2": "Sloped gantry safety-rail",
+      "block.industry_cubed.turquoiserailing_3": "Gantry safety-rail cap",
+      "block.industry_cubed.concretecatwalk": "Catwalk stairs",
+      "block.industry_cubed.gantryrail": "Framed gantry safety-rail",
+      "block.industry_cubed.framelessgantryrail": "Frameless gantry safety-rail",
+      "block.industry_cubed.concreteplatform": "Catwalk stairs",
+      "block.industry_cubed.doorswingl": "Laboratory Door — Left",
+      "block.industry_cubed.doorswingr": "Laboratory Door — Right",
+      "block.industry_cubed.dynamicconcrete": "Dynamicconcrete",
+      "fluid_type.industry_cubed.evilwater": "EVIL water",
+      "block.industry_cubed.evilwater": "EVIL water",
+      "item.industry_cubed.evilwater_bucket": "Evil water Bucket",
+      "fluid.industry_cubed.evilwater": "EVIL water",
+      "block.industry_cubed.liquidplaid": "Liquidplaid",
+      "fluid.industry_cubed.liquidplaid": "Liquidplaid",
+      "item.industry_cubed.liquidplaid_bucket": "Bucket of plaid",
+      "fluid_type.industry_cubed.liquidplaid": "Liquidplaid",
+      "effect.industry_cubed.plaidmania": "Plaidmania",
+      "attribute.industry_cubed.plaidat": "Plaidat",
+      "block.industry_cubed.blockofplaid": "Block of plaid",
+      "block.industry_cubed.ck_bhydroelectricturbine": "CK Bhydroelectricturbine",
+      "block.industry_cubed.pipe": "Pipe",
+      "block.industry_cubed.buffer": "Buffer",
+      "block.industry_cubed.orangejuice": "Orangejuice",
+      "item.industry_cubed.orangejuice_bucket": "Bucket of Orange Juice",
+      "fluid_type.industry_cubed.orangejuice": "Orangejuice",
+      "fluid.industry_cubed.orangejuice": "Orangejuice",
+      "item.industry_cubed.orangejuiceentity_spawn_egg": "Orangejuiceentity Spawn Egg",
+      "entity.industry_cubed.orangejuiceentity": "Orangejuiceentity",
+      "item_group.industry_cubed.goofyahhitems": "Goofyahhitems",
+      "block.industry_cubed.cabin": "Cabin",
+      "block.industry_cubed.cabincorner": "Cabin",
+      "block.industry_cubed.banister_1": "Public safety banister",
+      "block.industry_cubed.concretestair": "DYNA-CRETE stair",
+      "block.industry_cubed.concretemarkedstair": "DYNA-CRETE marked stair",
+      "block.industry_cubed.marketableplushiekmy": "Kriminality\u0027s marketable plushie",
+      "item_group.industry_cubed.plushies": "Plushies",
+      "block.industry_cubed.marketableplushieverid": "Verid\u0027s marketable plushie",
+      "block.industry_cubed.publicsafetyrail": "gantry banister",
+      "block.industry_cubed.rampbase": "Ramp base",
+      "block.industry_cubed.structuralbase": "Structural base",
+      "block.industry_cubed.ramprail": "slope rail",
+      "block.industry_cubed.archrail": "Archrail",
+      "block.industry_cubed.archrail_2": "Archrail",
+      "block.industry_cubed.lockablecasing": "Cee lockable casing",
+      "item.industry_cubed.wrenchchan": "Wrench-chan",
+      "block.industry_cubed.casingege": "Casing edge",
+      "block.industry_cubed.testingblock": "Testingblock",
+      "block.industry_cubed.fluidactor": "Fluidactor",
+      "block.industry_cubed.drain": "Fluidactor",
+      "block.industry_cubed.seed": "Fluidactor",
+      "block.industry_cubed.pipy": "Pipy",
+      "block.industry_cubed.penstockgate": "Penstockgate",
+      "block.industry_cubed.penstockgatewinch": "Penstockgatewinch",
+      "block.industry_cubed.ck_bpenstockgatewinch": "CK Bpenstockgatewinch",
+      "block.industry_cubed.ck_bpenstockgate": "CK Bpenstockgate"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModFluidTypes.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModFluids.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModMobEffects.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModAttributes.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModParticleTypes.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModParticles.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModFuels.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModBlocks.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModItems.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModBlockEntities.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModEntityRenderers.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModEntities.java",
+      "src/main/java/net/mcreator/industry_cubed/IndustryCubedMod.java",
+      "src/main/java/com/xenrao/mcreate/util/DirectionHelper.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/assets/industry_cubed/models/block/label_sign.json",
+      "src/main/java/com/verid/fcbridge/FlowCraftBridge.java",
+      "src/main/resources/assets/industry_cubed/sounds.json",
+      "src/main/java/com/mcwwpg/labelsign/LabelSignApi.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/com/xenrao/mcreate/client/McreateClientRenderer.java",
+      "src/main/java/net/mcreator/industry_cubed/network/IndustryCubedModVariables.java",
+      "src/main/java/com/xenrao/mcreate/client/McreateClientHandler.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModTabs.java",
+      "src/main/java/com/mcwwpg/labelsign/LabelSigns.java",
+      "src/main/java/com/xenrao/mcreate/custom/CustomDirectionalKineticBlock.java",
+      "src/main/java/com/mcwwpg/labelsign/client/LabelSignScreen.java",
+      "src/main/java/com/xenrao/mcreate/custom/CustomKineticBlockEntity.java",
+      "src/main/java/com/xenrao/mcreate/events/KineticTickEvent.java",
+      "src/main/java/com/xenrao/mcreate/events/GoggleTooltipEvent.java",
+      "src/main/java/com/mcwwpg/labelsign/LabelSignBlockEntity.java",
+      "src/main/java/net/mcreator/industry_cubed/init/IndustryCubedModSounds.java",
+      "src/main/java/com/mcwwpg/labelsign/client/LabelTemplates.java",
+      "src/main/resources/assets/industry_cubed/models/item/label_sign.json",
+      "src/main/java/com/mcwwpg/bridge/WwpgReader.java",
+      "src/main/java/com/mcwwpg/labelsign/LabelSignBlock.java",
+      "src/main/java/com/mcwwpg/labelsign/client/LabelTemplate.java",
+      "src/main/java/com/drainwave/bridge/DrainWave.java",
+      "src/main/java/com/mcwwpg/labelsign/client/LabelSignClient.java",
+      "src/main/resources/assets/industry_cubed/blockstates/label_sign.json",
+      "src/main/java/com/mcwwpg/labelsign/SetLabelTextPayload.java",
+      "src/main/java/com/mcwwpg/labelsign/client/LabelSignRenderer.java",
+      "src/main/java/net/mcreator/industry_cubed/client/RenderUtils.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Cleanroom Cel",
+        "children": []
+      },
+      {
+        "name": "Hazard Protection",
+        "children": [
+          {
+            "name": "Safety Fences",
+            "children": [
+              {
+                "name": "safety fence V2",
+                "children": []
+              },
+              {
+                "name": "braces",
+                "children": []
+              },
+              {
+                "name": "legacy fences",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "electrical panel shrouds",
+            "children": []
+          },
+          {
+            "name": "railings",
+            "children": [
+              {
+                "name": "Structural Rail",
+                "children": []
+              },
+              {
+                "name": "Rusted Railing",
+                "children": []
+              },
+              {
+                "name": "Decorative Banister",
+                "children": []
+              },
+              {
+                "name": "Pedestrian safety rail",
+                "children": []
+              },
+              {
+                "name": "Fall protection rail",
+                "children": []
+              },
+              {
+                "name": "corrosion-resistant railing",
+                "children": []
+              },
+              {
+                "name": "High-vis Railing",
+                "children": []
+              },
+              {
+                "name": "Reg hazard safety rail",
+                "children": []
+              },
+              {
+                "name": "Low hazard safety rail",
+                "children": []
+              },
+              {
+                "name": "green_railing",
+                "children": []
+              },
+              {
+                "name": "forgotten_railing",
+                "children": []
+              },
+              {
+                "name": "turquoise_railings",
+                "children": [
+                  {
+                    "name": "Public_safety_rail",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "stairs",
+            "children": []
+          },
+          {
+            "name": "catwalks",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "datacenters",
+        "children": []
+      },
+      {
+        "name": "plaid_procedures",
+        "children": []
+      },
+      {
+        "name": "active_industrial_components",
+        "children": []
+      },
+      {
+        "name": "doors",
+        "children": []
+      },
+      {
+        "name": "goofy_ahh items",
+        "children": []
+      },
+      {
+        "name": "plushies",
+        "children": []
+      },
+      {
+        "name": "accessability",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "industry_cubed",
+    "modName": "Industry cubed",
+    "version": "1.0.0",
+    "description": "a very well thought out deco mod with a few functioning blocks and components.",
+    "author": "Verdisquo97 and his plushie army",
+    "websiteURL": "https://mcreator.net",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "modPicture": "i3_logo",
+    "modIcon": "i3_logo",
+    "requiredMods": [
+      "create"
+    ],
+    "dependencies": [
+      "nerdys_sky_renderer"
+    ],
+    "dependants": [],
+    "mcreatorDependencies": [
+      "fcbridge_",
+      "drainwave_",
+      "wwpg_",
+      "create_",
+      "labelsign_"
+    ],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.industry_cubed"
+  },
+  "mcreatorVersion": 202600348716
+}

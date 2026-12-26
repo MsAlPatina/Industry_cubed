@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "metal1",
+        "1": "metal1",
+        "2": "bounding_box"
+      }
+    }
+  }
+}

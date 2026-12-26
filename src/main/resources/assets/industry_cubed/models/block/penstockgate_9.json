@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/penstock_gate_9",
+  "textures": {
+    "all": "industry_cubed:block/penstock_gate",
+    "particle": "industry_cubed:block/penstock_gate",
+    "missing": "industry_cubed:block/penstock_gate"
+  },
+  "render_type": "solid"
+}

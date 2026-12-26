@@ -1,0 +1,80 @@
+plugins {
+    id 'eclipse'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = '1.0'
+base.archivesName = providers.gradleProperty('mod_id').orElse('industry_cubed').get()
+
+def prop = { String name, String fallback = null ->
+    def provider = providers.gradleProperty(name)
+    if (provider.present) {
+        return provider.get()
+    }
+    if (fallback != null) {
+        return fallback
+    }
+    throw new GradleException("Missing required property '${name}' in gradle.properties")
+}
+
+def minecraftVersion = prop('minecraft_version')
+def createVersion = prop('create_version')
+def ponderVersion = prop('ponder_version')
+def flywheelVersion = prop('flywheel_version')
+def registrateVersion = prop('registrate_version')
+
+repositories {
+    maven { url = 'https://maven.createmod.net' } // Create, Ponder, Flywheel
+    maven { url = 'https://maven.ithundxr.dev/snapshots' } // Registrate
+}
+
+dependencies {
+    implementation("com.simibubi.create:create-${minecraftVersion}:${createVersion}:slim") { transitive = false }
+    implementation("net.createmod.ponder:ponder-neoforge:${ponderVersion}+mc${minecraftVersion}")
+    compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-${minecraftVersion}:${flywheelVersion}")
+    runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-${minecraftVersion}:${flywheelVersion}")
+    implementation("com.tterrag.registrate:Registrate:${registrateVersion}")
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+neoForge {
+    version = prop('neo_version', '21.1.265')
+
+    runs {
+        client {
+            client()
+
+            def mcreatorJvmOptions = providers.environmentVariable('MCREATOR_JVM_OPTIONS').orNull
+            if (mcreatorJvmOptions) {
+                mcreatorJvmOptions.split('\\s+').findAll { it.trim() }.each { arg ->
+                    jvmArgument(arg)
+                }
+            }
+        }
+        server {
+            server()
+        }
+
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        mcreator {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+apply from: 'mcreator.gradle'

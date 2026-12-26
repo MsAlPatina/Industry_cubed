@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/pedestriansafteyrailcap"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/pedestriansafteyrailcap",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/pedestriansafteyrailcap",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/pedestriansafteyrailcap",
+      "y": 270
+    }
+  }
+}

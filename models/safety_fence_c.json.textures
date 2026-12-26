@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "fence_3",
+        "1": "fence_3",
+        "2": "bounding_box"
+      }
+    }
+  }
+}

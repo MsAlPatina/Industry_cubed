@@ -1,0 +1,10 @@
+{
+  "parent": "industry_cubed:custom/catwalk_20",
+  "textures": {
+    "all": "industry_cubed:block/catwalk_frame",
+    "particle": "industry_cubed:block/catwalk_frame",
+    "1": "industry_cubed:block/texture",
+    "2": "industry_cubed:block/rust"
+  },
+  "render_type": "solid"
+}

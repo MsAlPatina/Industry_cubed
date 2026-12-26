@@ -1,0 +1,103 @@
+{
+  "variants": {
+    "saturation=0": {
+      "model": "industry_cubed:block/dynamicconcrete_0"
+    },
+    "saturation=1": {
+      "model": "industry_cubed:block/dynamicconcrete_1"
+    },
+    "saturation=2": {
+      "model": "industry_cubed:block/dynamicconcrete_2"
+    },
+    "saturation=3": {
+      "model": "industry_cubed:block/dynamicconcrete_3"
+    },
+    "saturation=4": {
+      "model": "industry_cubed:block/dynamicconcrete_4"
+    },
+    "saturation=5": {
+      "model": "industry_cubed:block/dynamicconcrete_5"
+    },
+    "saturation=6": {
+      "model": "industry_cubed:block/dynamicconcrete_6"
+    },
+    "saturation=7": {
+      "model": "industry_cubed:block/dynamicconcrete_7"
+    },
+    "saturation=8": {
+      "model": "industry_cubed:block/dynamicconcrete_8"
+    },
+    "saturation=9": {
+      "model": "industry_cubed:block/dynamicconcrete_9"
+    },
+    "saturation=10": {
+      "model": "industry_cubed:block/dynamicconcrete_10"
+    },
+    "saturation=11": {
+      "model": "industry_cubed:block/dynamicconcrete_11"
+    },
+    "saturation=12": {
+      "model": "industry_cubed:block/dynamicconcrete_12"
+    },
+    "saturation=13": {
+      "model": "industry_cubed:block/dynamicconcrete_13"
+    },
+    "saturation=14": {
+      "model": "industry_cubed:block/dynamicconcrete_14"
+    },
+    "saturation=15": {
+      "model": "industry_cubed:block/dynamicconcrete_15"
+    },
+    "saturation=16": {
+      "model": "industry_cubed:block/dynamicconcrete_16"
+    },
+    "saturation=17": {
+      "model": "industry_cubed:block/dynamicconcrete_17"
+    },
+    "saturation=18": {
+      "model": "industry_cubed:block/dynamicconcrete_18"
+    },
+    "saturation=19": {
+      "model": "industry_cubed:block/dynamicconcrete_19"
+    },
+    "saturation=20": {
+      "model": "industry_cubed:block/dynamicconcrete_20"
+    },
+    "saturation=21": {
+      "model": "industry_cubed:block/dynamicconcrete_21"
+    },
+    "saturation=22": {
+      "model": "industry_cubed:block/dynamicconcrete_22"
+    },
+    "saturation=23": {
+      "model": "industry_cubed:block/dynamicconcrete_23"
+    },
+    "saturation=24": {
+      "model": "industry_cubed:block/dynamicconcrete_24"
+    },
+    "saturation=25": {
+      "model": "industry_cubed:block/dynamicconcrete_25"
+    },
+    "saturation=26": {
+      "model": "industry_cubed:block/dynamicconcrete_26"
+    },
+    "saturation=27": {
+      "model": "industry_cubed:block/dynamicconcrete_27"
+    },
+    "saturation=28": {
+      "model": "industry_cubed:block/dynamicconcrete_28"
+    },
+    "saturation=29": {
+      "model": "industry_cubed:block/dynamicconcrete_29"
+    },
+    "saturation=30": {
+      "model": "industry_cubed:block/dynamicconcrete_30"
+    },
+    "saturation=31": {
+      "model": "industry_cubed:block/dynamicconcrete_31"
+    },
+    "saturation=32": {
+      "model": "industry_cubed:block/dynamicconcrete"
+    }
+  }
+}

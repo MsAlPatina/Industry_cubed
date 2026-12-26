@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "console1",
+        "1": "console2",
+        "2": "console3",
+        "3": "console4"
+      }
+    }
+  }
+}

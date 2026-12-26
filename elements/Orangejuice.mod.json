@@ -1,0 +1,55 @@
+{
+  "_fv": 92,
+  "_type": "fluid",
+  "definition": {
+    "name": "Orangejuice",
+    "bucketName": "Bucket of Orange Juice",
+    "textureStill": "orange_juice",
+    "textureFlowing": "orange_juice",
+    "textureRenderOverlay": "",
+    "hasFog": true,
+    "fogColor": {
+      "value": -20480,
+      "falpha": 0.0
+    },
+    "fogStartDistance": {
+      "fixedValue": 0.0
+    },
+    "fogEndDistance": {
+      "fixedValue": 5.0
+    },
+    "tintType": "No tint",
+    "canMultiply": true,
+    "flowRate": 5,
+    "levelDecrease": 1,
+    "slopeFindDistance": 4,
+    "spawnParticles": true,
+    "dripParticle": "DRIPPING_HONEY",
+    "flowStrength": 1.0,
+    "luminosity": 0,
+    "density": 1000,
+    "viscosity": 1000,
+    "temperature": 1,
+    "type": "WATER",
+    "generateBucket": true,
+    "textureBucket": "",
+    "creativeTabs": [
+      "CUSTOM:Goofyahhitems"
+    ],
+    "emptySound": "",
+    "rarity": "EPIC",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "resistance": 100.0,
+    "luminance": 0,
+    "lightOpacity": 1,
+    "emissiveRendering": false,
+    "tickRate": 0,
+    "ignitedByLava": false,
+    "flammability": 0,
+    "fireSpreadSpeed": 0,
+    "colorOnMap": "DEFAULT",
+    "onRandomUpdateEvent": "OrangejuiceentityNaturalEntitySpawningCondition"
+  }
+}

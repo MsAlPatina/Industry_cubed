@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,switch_state=true": {
+      "model": "industry_cubed:block/doorswingl_0"
+    },
+    "facing=north,switch_state=false": {
+      "model": "industry_cubed:block/doorswingl_1"
+    },
+    "facing=east,switch_state=true": {
+      "model": "industry_cubed:block/doorswingl_0",
+      "y": 90
+    },
+    "facing=east,switch_state=false": {
+      "model": "industry_cubed:block/doorswingl_1",
+      "y": 90
+    },
+    "facing=south,switch_state=true": {
+      "model": "industry_cubed:block/doorswingl_0",
+      "y": 180
+    },
+    "facing=south,switch_state=false": {
+      "model": "industry_cubed:block/doorswingl_1",
+      "y": 180
+    },
+    "facing=west,switch_state=true": {
+      "model": "industry_cubed:block/doorswingl_0",
+      "y": 270
+    },
+    "facing=west,switch_state=false": {
+      "model": "industry_cubed:block/doorswingl_1",
+      "y": 270
+    }
+  }
+}

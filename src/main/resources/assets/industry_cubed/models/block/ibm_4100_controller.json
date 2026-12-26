@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/ibm_putor",
+  "textures": {
+    "all": "industry_cubed:block/black_things",
+    "particle": "industry_cubed:block/black_things",
+    "0": "industry_cubed:block/black_things"
+  },
+  "render_type": "solid"
+}

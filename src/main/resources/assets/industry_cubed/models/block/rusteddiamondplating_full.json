@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "industry_cubed:block/forgotten_green",
+    "bottom": "industry_cubed:block/forgotten_green",
+    "top": "industry_cubed:block/diamond_plate",
+    "side": "industry_cubed:block/forgotten_green"
+  },
+  "render_type": "solid"
+}

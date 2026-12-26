@@ -1,0 +1,10 @@
+{
+  "parent": "industry_cubed:custom/relay_box",
+  "textures": {
+    "all": "industry_cubed:block/shroud_main",
+    "particle": "industry_cubed:block/shroud_main",
+    "0": "industry_cubed:block/shroud_main",
+    "3": "minecraft:block/gray_stained_glass"
+  },
+  "render_type": "translucent"
+}

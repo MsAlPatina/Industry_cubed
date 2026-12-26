@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "1": "forgotten_green",
+        "2": "rusted_grate"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "industry_cubed:custom/plushiebase",
+  "textures": {
+    "all": "industry_cubed:block/verid",
+    "particle": "industry_cubed:block/verid",
+    "0": "industry_cubed:block/verid",
+    "1": "industry_cubed:block/veridoverlay",
+    "2": "industry_cubed:block/screwdriver",
+    "3": "industry_cubed:block/tip"
+  },
+  "render_type": "cutout"
+}

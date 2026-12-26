@@ -1,0 +1,54 @@
+{
+  "_fv": 92,
+  "_type": "fluid",
+  "definition": {
+    "name": "EVIL water",
+    "bucketName": "Evil water Bucket",
+    "textureStill": "evilness",
+    "textureFlowing": "evilness",
+    "textureRenderOverlay": "evil",
+    "hasFog": true,
+    "fogColor": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "fogStartDistance": {
+      "fixedValue": 0.0
+    },
+    "fogEndDistance": {
+      "fixedValue": 10.0
+    },
+    "tintType": "Fog",
+    "canMultiply": true,
+    "flowRate": 1,
+    "levelDecrease": 8,
+    "slopeFindDistance": 1,
+    "spawnParticles": false,
+    "dripParticle": "EXPLOSION_NORMAL",
+    "flowStrength": -25.0,
+    "luminosity": 15,
+    "density": 3000,
+    "viscosity": 100000,
+    "temperature": 30000,
+    "type": "WATER",
+    "generateBucket": true,
+    "textureBucket": "",
+    "creativeTabs": [
+      "CUSTOM:Goofyahhitems"
+    ],
+    "emptySound": "",
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "resistance": 100.0,
+    "luminance": 0,
+    "lightOpacity": 15,
+    "emissiveRendering": true,
+    "tickRate": 20,
+    "ignitedByLava": true,
+    "flammability": 20,
+    "fireSpreadSpeed": 1,
+    "colorOnMap": "WARPED_NYLIUM"
+  }
+}

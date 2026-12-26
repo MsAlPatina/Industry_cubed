@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/legacyfence2"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/legacyfence2",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/legacyfence2",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/legacyfence2",
+      "y": 270
+    }
+  }
+}

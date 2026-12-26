@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "minecraft:orange_concrete",
+        "1": "minecraft:orange_concrete",
+        "2": "bounding_box"
+      }
+    }
+  }
+}

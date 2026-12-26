@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "facing=north,in_out=true": {
+      "model": "industry_cubed:block/buffer_0"
+    },
+    "facing=north,in_out=false": {
+      "model": "industry_cubed:block/buffer_1"
+    },
+    "facing=east,in_out=true": {
+      "model": "industry_cubed:block/buffer_0",
+      "y": 90
+    },
+    "facing=east,in_out=false": {
+      "model": "industry_cubed:block/buffer_1",
+      "y": 90
+    },
+    "facing=south,in_out=true": {
+      "model": "industry_cubed:block/buffer_0",
+      "y": 180
+    },
+    "facing=south,in_out=false": {
+      "model": "industry_cubed:block/buffer_1",
+      "y": 180
+    },
+    "facing=west,in_out=true": {
+      "model": "industry_cubed:block/buffer_0",
+      "y": 270
+    },
+    "facing=west,in_out=false": {
+      "model": "industry_cubed:block/buffer_1",
+      "y": 270
+    },
+    "facing=up,in_out=true": {
+      "model": "industry_cubed:block/buffer_0",
+      "x": 270
+    },
+    "facing=up,in_out=false": {
+      "model": "industry_cubed:block/buffer_1",
+      "x": 270
+    },
+    "facing=down,in_out=true": {
+      "model": "industry_cubed:block/buffer_0",
+      "x": 90
+    },
+    "facing=down,in_out=false": {
+      "model": "industry_cubed:block/buffer_1",
+      "x": 90
+    }
+  }
+}

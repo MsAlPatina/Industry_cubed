@@ -1,0 +1,15 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "aluminum",
+        "1": "copper",
+        "2": "d_dark_metal",
+        "3": "minecraft:cyan_stained_glass",
+        "4": "minecraft:stripped_mangrove_log",
+        "6": "minecraft:lime_terracotta"
+      }
+    }
+  }
+}

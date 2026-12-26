@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/concretestair"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/concretestair",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/concretestair",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/concretestair",
+      "y": 270
+    }
+  }
+}

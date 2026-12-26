@@ -1,0 +1,63 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"elements": [
+		{
+			"from": [1, 0, 0],
+			"to": [2, 32, 16],
+			"rotation": {"angle": 0, "axis": "x", "origin": [12, 15, -1]},
+			"color": 3,
+			"faces": {
+				"north": {"uv": [0, 0, 1, 16], "rotation": 180, "texture": "#missing"},
+				"east": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#missing"},
+				"south": {"uv": [0, 0, 1, 16], "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#missing"},
+				"up": {"uv": [0, 0, 1, 16], "texture": "#missing"},
+				"down": {"uv": [15, 0, 16, 16], "rotation": 180, "texture": "#missing"}
+			}
+		},
+		{
+			"from": [0, 0, 0],
+			"to": [1, 32, 16],
+			"rotation": {"angle": 0, "axis": "x", "origin": [11, 15, -1]},
+			"color": 3,
+			"faces": {
+				"north": {"uv": [0, 0, 1, 16], "rotation": 180, "texture": "#missing"},
+				"east": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#missing"},
+				"south": {"uv": [0, 0, 1, 16], "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#missing"},
+				"up": {"uv": [0, 0, 1, 16], "texture": "#missing"},
+				"down": {"uv": [15, 0, 16, 16], "rotation": 180, "texture": "#missing"}
+			}
+		},
+		{
+			"from": [-1, 0, 0],
+			"to": [0, 32, 16],
+			"rotation": {"angle": 0, "axis": "x", "origin": [10, 15, -1]},
+			"color": 3,
+			"faces": {
+				"north": {"uv": [0, 0, 1, 16], "rotation": 180, "texture": "#missing"},
+				"east": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#missing"},
+				"south": {"uv": [0, 0, 1, 16], "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#missing"},
+				"up": {"uv": [0, 0, 1, 16], "texture": "#missing"},
+				"down": {"uv": [15, 0, 16, 16], "rotation": 180, "texture": "#missing"}
+			}
+		},
+		{
+			"from": [-1, 0, 0],
+			"to": [0, 32, 16],
+			"rotation": {"angle": 0, "axis": "x", "origin": [10, 15, -1]},
+			"color": 3,
+			"faces": {
+				"north": {"uv": [0, 0, 1, 16], "rotation": 180, "texture": "#missing"},
+				"east": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#missing"},
+				"south": {"uv": [0, 0, 1, 16], "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#missing"},
+				"up": {"uv": [0, 0, 1, 16], "texture": "#missing"},
+				"down": {"uv": [15, 0, 16, 16], "rotation": 180, "texture": "#missing"}
+			}
+		}
+	],
+	"display": {}
+}

@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "aluminum",
+        "1": "copper",
+        "2": "d_dark_metal",
+        "3": "d_blue_metal",
+        "4": "electrometer"
+      }
+    }
+  }
+}

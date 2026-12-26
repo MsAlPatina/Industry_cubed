@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "pipes_front",
+        "1": "pipes_side"
+      }
+    }
+  }
+}

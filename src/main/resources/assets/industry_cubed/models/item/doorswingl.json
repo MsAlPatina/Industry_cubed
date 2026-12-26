@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "industry_cubed:item/lab_door_l"
+  },
+  "render_type": "translucent"
+}

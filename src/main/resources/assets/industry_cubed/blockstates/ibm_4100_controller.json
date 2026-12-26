@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry_cubed:block/ibm_4100_controller"
+    },
+    "facing=east": {
+      "model": "industry_cubed:block/ibm_4100_controller",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "industry_cubed:block/ibm_4100_controller",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry_cubed:block/ibm_4100_controller",
+      "y": 270
+    }
+  }
+}

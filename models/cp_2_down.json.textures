@@ -1,0 +1,15 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "electrometer",
+        "1": "d_dark_metal",
+        "2": "aluminum",
+        "3": "copper",
+        "4": "d_blue_metal",
+        "5": "minecraft:beacon"
+      }
+    }
+  }
+}

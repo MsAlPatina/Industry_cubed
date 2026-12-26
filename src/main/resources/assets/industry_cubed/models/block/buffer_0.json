@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/in",
+  "textures": {
+    "all": "minecraft:block/blue_concrete",
+    "particle": "industry_cubed:block/air",
+    "missing": "minecraft:block/blue_concrete"
+  },
+  "render_type": "translucent"
+}

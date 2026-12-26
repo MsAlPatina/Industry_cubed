@@ -1,0 +1,12 @@
+{
+  "parent": "industry_cubed:custom/dyna_concrete_marked_stair",
+  "textures": {
+    "all": "industry_cubed:block/air",
+    "particle": "industry_cubed:block/air",
+    "2": "industry_cubed:block/saturation_0a",
+    "4": "industry_cubed:block/alpha4",
+    "7": "industry_cubed:block/pavement",
+    "8": "industry_cubed:block/yeller"
+  },
+  "render_type": "solid"
+}

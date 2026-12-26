@@ -1,0 +1,9 @@
+{
+  "parent": "block/template_glass_pane_post",
+  "textures": {
+    "particle": "minecraft:block/light_gray_concrete",
+    "pane": "minecraft:block/light_gray_concrete",
+    "edge": "minecraft:block/light_gray_concrete"
+  },
+  "render_type": "cutout"
+}

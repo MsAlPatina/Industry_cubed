@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/frameless_grating_b",
+  "textures": {
+    "all": "industry_cubed:block/catwalk_frame",
+    "particle": "industry_cubed:block/catwalk_frame",
+    "2": "industry_cubed:block/rusted_grate"
+  },
+  "render_type": "solid"
+}

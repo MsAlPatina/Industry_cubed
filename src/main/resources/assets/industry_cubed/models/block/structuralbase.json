@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "industry_cubed:block/base",
+    "up": "industry_cubed:block/pavement",
+    "north": "industry_cubed:block/base",
+    "east": "industry_cubed:block/base",
+    "south": "industry_cubed:block/base",
+    "west": "industry_cubed:block/base",
+    "particle": "industry_cubed:block/base"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,14 @@
+{
+  "_fv": 92,
+  "_type": "attribute",
+  "definition": {
+    "name": "Plaidat",
+    "minValue": 0.0,
+    "maxValue": 255.0,
+    "defaultValue": 0.0,
+    "sentiment": "NEGATIVE",
+    "addToAllEntities": false,
+    "addToPlayers": true,
+    "entities": []
+  }
+}

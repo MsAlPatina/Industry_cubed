@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "shroud_main",
+        "2": "ring",
+        "missing": "minecraft:red_stained_glass"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "1": "fence_2",
+        "2": "rusted_grate"
+      }
+    }
+  }
+}

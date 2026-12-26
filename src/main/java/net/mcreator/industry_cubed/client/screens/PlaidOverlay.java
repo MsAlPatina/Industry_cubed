@@ -1,0 +1,57 @@
+package net.mcreator.industry_cubed.client.screens;
+
+import net.neoforged.neoforge.client.event.ScreenEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.EventPriority;
+import net.neoforged.api.distmarker.Dist;
+
+import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.client.renderer.GameRenderer;
+import net.minecraft.client.gui.screens.inventory.CrafterScreen;
+import net.minecraft.client.Minecraft;
+
+import net.mcreator.industry_cubed.procedures.PlaidDisplayOverlayIngameProcedure;
+
+import com.mojang.blaze3d.systems.RenderSystem;
+import com.mojang.blaze3d.platform.GlStateManager;
+
+@EventBusSubscriber(Dist.CLIENT)
+public class PlaidOverlay {
+	private static final ResourceLocation BACKGROUND = ResourceLocation.parse("industry_cubed:textures/screens/plaid.png");
+
+	@SubscribeEvent(priority = EventPriority.HIGHEST)
+	public static void eventHandler(ScreenEvent.Render.Post event) {
+		if (event.getScreen() instanceof CrafterScreen) {
+			int w = event.getGuiGraphics().guiWidth();
+			int h = event.getGuiGraphics().guiHeight();
+			Level world = null;
+			double x = 0;
+			double y = 0;
+			double z = 0;
+			Player entity = Minecraft.getInstance().player;
+			if (entity != null) {
+				world = entity.level();
+				x = entity.getX();
+				y = entity.getY();
+				z = entity.getZ();
+			}
+			RenderSystem.disableDepthTest();
+			RenderSystem.depthMask(false);
+			RenderSystem.enableBlend();
+			RenderSystem.setShader(GameRenderer::getPositionTexShader);
+			RenderSystem.blendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
+			RenderSystem.setShaderColor(1, 1, 1, 1);
+			if (PlaidDisplayOverlayIngameProcedure.execute(world, entity)) {
+				event.getGuiGraphics().blit(BACKGROUND, 0, 0, 0, 0, w, h, w, h);
+			}
+			RenderSystem.depthMask(true);
+			RenderSystem.defaultBlendFunc();
+			RenderSystem.enableDepthTest();
+			RenderSystem.disableBlend();
+			RenderSystem.setShaderColor(1, 1, 1, 1);
+		}
+	}
+}

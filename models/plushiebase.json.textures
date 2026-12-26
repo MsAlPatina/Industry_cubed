@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "verid",
+        "1": "veridoverlay",
+        "2": "screwdriver",
+        "3": "tip"
+      }
+    }
+  }
+}

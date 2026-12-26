@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "shroud_main",
+        "3": "minecraft:gray_stained_glass"
+      }
+    }
+  }
+}

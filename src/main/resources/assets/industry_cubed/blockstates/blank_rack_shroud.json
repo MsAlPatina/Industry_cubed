@@ -1,0 +1,57 @@
+{
+  "variants": {
+    "face=floor,facing=north": {
+      "model": "industry_cubed:block/blank_rack_shroud"
+    },
+    "face=floor,facing=east": {
+      "model": "industry_cubed:block/blank_rack_shroud",
+      "y": 90
+    },
+    "face=floor,facing=south": {
+      "model": "industry_cubed:block/blank_rack_shroud",
+      "y": 180
+    },
+    "face=floor,facing=west": {
+      "model": "industry_cubed:block/blank_rack_shroud",
+      "y": 270
+    },
+    "face=wall,facing=north": {
+      "model": "industry_cubed:block/blank_rack_shroud",
+      "x": 90
+    },
+    "face=wall,facing=east": {
+      "model": "industry_cubed:block/blank_rack_shroud",
+      "x": 90,
+      "y": 90
+    },
+    "face=wall,facing=south": {
+      "model": "industry_cubed:block/blank_rack_shroud",
+      "x": 90,
+      "y": 180
+    },
+    "face=wall,facing=west": {
+      "model": "industry_cubed:block/blank_rack_shroud",
+      "x": 90,
+      "y": 270
+    },
+    "face=ceiling,facing=north": {
+      "model": "industry_cubed:block/blank_rack_shroud",
+      "x": 180,
+      "y": 180
+    },
+    "face=ceiling,facing=east": {
+      "model": "industry_cubed:block/blank_rack_shroud",
+      "x": 180,
+      "y": 270
+    },
+    "face=ceiling,facing=south": {
+      "model": "industry_cubed:block/blank_rack_shroud",
+      "x": 180
+    },
+    "face=ceiling,facing=west": {
+      "model": "industry_cubed:block/blank_rack_shroud",
+      "x": 180,
+      "y": 90
+    }
+  }
+}

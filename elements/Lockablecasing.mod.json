@@ -1,0 +1,648 @@
+{
+  "_fv": 92,
+  "_type": "block",
+  "definition": {
+    "texture": "minecraft:light_gray_concrete",
+    "textureTop": "",
+    "textureLeft": "",
+    "textureFront": "",
+    "textureRight": "",
+    "textureBack": "",
+    "renderType": 2,
+    "customModelName": "casing_bb_lockout:default",
+    "rotationMode": 1,
+    "enablePitch": false,
+    "emissiveRendering": false,
+    "displayFluidOverlay": false,
+    "multipartModel": false,
+    "states": [
+      {
+        "texture": "casing",
+        "textureTop": "",
+        "textureLeft": "",
+        "textureFront": "",
+        "textureRight": "",
+        "textureBack": "",
+        "renderType": 2,
+        "customModelName": "lockable_case:default",
+        "particleTexture": "",
+        "hasCustomBoundingBox": false,
+        "boundingBoxes": [
+          {
+            "mx": -0.25,
+            "my": -0.25,
+            "mz": 23.0,
+            "Mx": 16.25,
+            "My": 0.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": -0.25,
+            "my": 15.75,
+            "mz": 23.0,
+            "Mx": 16.25,
+            "My": 16.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": -0.25,
+            "my": 0.75,
+            "mz": 23.0,
+            "Mx": 1.0,
+            "My": 15.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": 15.0,
+            "my": 0.75,
+            "mz": 23.0,
+            "Mx": 16.25,
+            "My": 15.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": -0.5,
+            "my": 0.5,
+            "mz": 22.0,
+            "Mx": 16.5,
+            "My": 16.0,
+            "Mz": 23.0,
+            "subtract": false
+          },
+          {
+            "mx": 14.0,
+            "my": 4.5,
+            "mz": 21.85,
+            "Mx": 15.0,
+            "My": 8.0,
+            "Mz": 22.35,
+            "subtract": false
+          }
+        ],
+        "stateMap": [
+          {
+            "property": {
+              "name": "CUSTOM:open",
+              "type": "logic"
+            },
+            "value": false
+          },
+          {
+            "property": {
+              "name": "CUSTOM:locked",
+              "type": "logic"
+            },
+            "value": false
+          }
+        ]
+      },
+      {
+        "texture": "casing",
+        "textureTop": "",
+        "textureLeft": "",
+        "textureFront": "",
+        "textureRight": "",
+        "textureBack": "",
+        "renderType": 2,
+        "customModelName": "lockable_case_open:default",
+        "particleTexture": "",
+        "hasCustomBoundingBox": true,
+        "boundingBoxes": [
+          {
+            "mx": -0.25,
+            "my": -0.25,
+            "mz": 23.0,
+            "Mx": 16.25,
+            "My": 0.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": -0.25,
+            "my": 15.75,
+            "mz": 23.0,
+            "Mx": 16.25,
+            "My": 16.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": -0.25,
+            "my": 0.75,
+            "mz": 23.0,
+            "Mx": 1.0,
+            "My": 15.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": 15.0,
+            "my": 0.75,
+            "mz": 23.0,
+            "Mx": 16.25,
+            "My": 15.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": -0.5,
+            "my": 0.5,
+            "mz": 6.0,
+            "Mx": 0.5,
+            "My": 16.0,
+            "Mz": 23.0,
+            "subtract": false
+          },
+          {
+            "mx": -0.65,
+            "my": 4.5,
+            "mz": 7.5,
+            "Mx": -0.15,
+            "My": 8.0,
+            "Mz": 8.5,
+            "subtract": false
+          }
+        ],
+        "stateMap": [
+          {
+            "property": {
+              "name": "CUSTOM:open",
+              "type": "logic"
+            },
+            "value": true
+          },
+          {
+            "property": {
+              "name": "CUSTOM:locked",
+              "type": "logic"
+            },
+            "value": false
+          }
+        ]
+      },
+      {
+        "texture": "casing",
+        "textureTop": "",
+        "textureLeft": "",
+        "textureFront": "",
+        "textureRight": "",
+        "textureBack": "",
+        "renderType": 2,
+        "customModelName": "lockable_case_open:default",
+        "particleTexture": "",
+        "hasCustomBoundingBox": true,
+        "boundingBoxes": [
+          {
+            "mx": -0.25,
+            "my": -0.25,
+            "mz": 23.0,
+            "Mx": 16.25,
+            "My": 0.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": -0.25,
+            "my": 15.75,
+            "mz": 23.0,
+            "Mx": 16.25,
+            "My": 16.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": -0.25,
+            "my": 0.75,
+            "mz": 23.0,
+            "Mx": 1.0,
+            "My": 15.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": 15.0,
+            "my": 0.75,
+            "mz": 23.0,
+            "Mx": 16.25,
+            "My": 15.75,
+            "Mz": 31.5,
+            "subtract": false
+          },
+          {
+            "mx": -0.5,
+            "my": 0.5,
+            "mz": 6.0,
+            "Mx": 0.5,
+            "My": 16.0,
+            "Mz": 23.0,
+            "subtract": false
+          },
+          {
+            "mx": -0.65,
+            "my": 4.5,
+            "mz": 7.5,
+            "Mx": -0.15,
+            "My": 8.0,
+            "Mz": 8.5,
+            "subtract": false
+          }
+        ],
+        "stateMap": [
+          {
+            "property": {
+              "name": "CUSTOM:open",
+              "type": "logic"
+            },
+            "value": true
+          },
+          {
+            "property": {
+              "name": "CUSTOM:locked",
+              "type": "logic"
+            },
+            "value": true
+          }
+        ]
+      },
+      {
+        "texture": "casing",
+        "textureTop": "",
+        "textureLeft": "",
+        "textureFront": "",
+        "textureRight": "",
+        "textureBack": "",
+        "renderType": 2,
+        "customModelName": "lockable_case:default",
+        "particleTexture": "",
+        "hasCustomBoundingBox": false,
+        "boundingBoxes": [
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 21.0,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 22.0,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 22.0,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 23.0,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 23.0,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 24.0,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 24.0,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 25.0,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 25.0,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 26.0,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 26.0,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 27.0,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 26.9,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 27.9,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 28.8,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 29.8,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 27.8,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 28.8,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 29.8,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 30.8,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 30.8,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 31.8,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 20.8,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 31.8,
+            "subtract": false
+          },
+          {
+            "mx": 15.0,
+            "my": 0.0,
+            "mz": 20.8,
+            "Mx": 17.0,
+            "My": 17.0,
+            "Mz": 31.8,
+            "subtract": false
+          },
+          {
+            "mx": 13.0,
+            "my": 0.0,
+            "mz": 20.8,
+            "Mx": 15.0,
+            "My": 17.0,
+            "Mz": 31.8,
+            "subtract": false
+          },
+          {
+            "mx": 11.0,
+            "my": 0.0,
+            "mz": 20.8,
+            "Mx": 13.0,
+            "My": 17.0,
+            "Mz": 31.8,
+            "subtract": false
+          },
+          {
+            "mx": 9.0,
+            "my": 0.0,
+            "mz": 20.8,
+            "Mx": 11.0,
+            "My": 17.0,
+            "Mz": 31.8,
+            "subtract": false
+          },
+          {
+            "mx": 7.0,
+            "my": 0.0,
+            "mz": 20.8,
+            "Mx": 9.0,
+            "My": 17.0,
+            "Mz": 31.8,
+            "subtract": false
+          },
+          {
+            "mx": 5.0,
+            "my": 0.0,
+            "mz": 20.8,
+            "Mx": 7.0,
+            "My": 17.0,
+            "Mz": 31.8,
+            "subtract": false
+          },
+          {
+            "mx": 3.0,
+            "my": 0.0,
+            "mz": 20.8,
+            "Mx": 5.0,
+            "My": 17.0,
+            "Mz": 31.8,
+            "subtract": false
+          },
+          {
+            "mx": 1.0,
+            "my": 0.0,
+            "mz": 20.8,
+            "Mx": 3.0,
+            "My": 17.0,
+            "Mz": 31.8,
+            "subtract": false
+          },
+          {
+            "mx": -1.0,
+            "my": 0.0,
+            "mz": 20.8,
+            "Mx": 1.0,
+            "My": 17.0,
+            "Mz": 31.8,
+            "subtract": false
+          }
+        ],
+        "stateMap": [
+          {
+            "property": {
+              "name": "CUSTOM:open",
+              "type": "logic"
+            },
+            "value": false
+          },
+          {
+            "property": {
+              "name": "CUSTOM:locked",
+              "type": "logic"
+            },
+            "value": true
+          }
+        ]
+      }
+    ],
+    "animations": [],
+    "itemTexture": "cee_board",
+    "particleTexture": "",
+    "blockSetType": "OAK",
+    "leavesParticleChance": 0.0,
+    "tintType": "No tint",
+    "isItemTinted": false,
+    "hasTransparency": true,
+    "connectedSides": false,
+    "transparencyType": "SOLID",
+    "disableOffset": false,
+    "boundingBoxes": [
+      {
+        "mx": 0.0,
+        "my": 0.0,
+        "mz": 16.0,
+        "Mx": 16.0,
+        "My": 16.0,
+        "Mz": 32.0,
+        "subtract": false
+      },
+      {
+        "mx": 0.0,
+        "my": 0.0,
+        "mz": 16.0,
+        "Mx": 16.0,
+        "My": 16.0,
+        "Mz": 32.0,
+        "subtract": false
+      },
+      {
+        "mx": 0.0,
+        "my": 0.0,
+        "mz": 16.0,
+        "Mx": 16.0,
+        "My": 16.0,
+        "Mz": 32.0,
+        "subtract": false
+      },
+      {
+        "mx": 0.0,
+        "my": 0.0,
+        "mz": 16.0,
+        "Mx": 16.0,
+        "My": 16.0,
+        "Mz": 32.0,
+        "subtract": false
+      }
+    ],
+    "customProperties": [
+      {
+        "name": "CUSTOM:open",
+        "type": "logic",
+        "value": false
+      },
+      {
+        "name": "CUSTOM:locked",
+        "type": "logic",
+        "value": false
+      }
+    ],
+    "name": "Cee lockable casing",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "hardness": 1.0,
+    "resistance": 10.0,
+    "hasGravity": false,
+    "isWaterloggable": false,
+    "hasBlockItem": true,
+    "maxStackSize": 64,
+    "rarity": "COMMON",
+    "immuneToFire": false,
+    "creativeTabs": [
+      "CUSTOM:SafetyElements"
+    ],
+    "destroyTool": "Not specified",
+    "customDrop": "",
+    "dropAmount": 1,
+    "xpAmountMin": 0,
+    "xpAmountMax": 0,
+    "useLootTableForDrops": false,
+    "requiresCorrectTool": false,
+    "enchantPowerBonus": 0.0,
+    "plantsGrowOn": false,
+    "canRedstoneConnect": false,
+    "hasCustomOpacity": true,
+    "lightOpacity": 0,
+    "tickRate": 0,
+    "tickRandomly": false,
+    "isReplaceable": false,
+    "canProvidePower": false,
+    "forceRedstoneConductor": false,
+    "emittedRedstonePower": {
+      "fixedValue": 15.0
+    },
+    "colorOnMap": "DEFAULT",
+    "noteBlockInstrument": "harp",
+    "creativePickItem": "",
+    "offsetType": "NONE",
+    "aiPathNodeType": "DEFAULT",
+    "strippingResult": "",
+    "ignitedByLava": false,
+    "flammability": 0,
+    "fireSpreadSpeed": 0,
+    "isLadder": false,
+    "slipperiness": 0.6,
+    "speedFactor": 1.0,
+    "jumpFactor": 1.0,
+    "reactionToPushing": "NORMAL",
+    "isNotColidable": false,
+    "soundOnStep": "METAL",
+    "isCustomSoundType": false,
+    "breakSound": "",
+    "fallSound": "",
+    "hitSound": "",
+    "placeSound": "",
+    "stepSound": "",
+    "luminance": {
+      "fixedValue": 0.0
+    },
+    "unbreakable": false,
+    "vanillaToolTier": "NONE",
+    "isBonemealable": false,
+    "sensitiveToVibration": false,
+    "vibrationalEvents": [],
+    "vibrationSensitivityRadius": {
+      "fixedValue": 7.0
+    },
+    "hasInventory": true,
+    "openGUIOnRightClick": false,
+    "inventorySize": 9,
+    "inventoryStackSize": 99,
+    "inventoryDropWhenDestroyed": true,
+    "inventoryComparatorPower": true,
+    "inventoryOutSlotIDs": [],
+    "inventoryInSlotIDs": [],
+    "hasEnergyStorage": false,
+    "energyInitial": 0,
+    "energyCapacity": 400000,
+    "energyMaxReceive": 200,
+    "energyMaxExtract": 200,
+    "isFluidTank": false,
+    "fluidCapacity": 8000,
+    "fluidRestrictions": [],
+    "onRightClicked": "LockablecasingOnBlockRightclicked",
+    "generateFeature": false,
+    "restrictionBiomes": [],
+    "blocksToReplace": [
+      "TAG:stone_ore_replaceables"
+    ],
+    "generationShape": "UNIFORM",
+    "frequencyPerChunks": 10,
+    "frequencyOnChunk": 16,
+    "minGenerateHeight": 0,
+    "maxGenerateHeight": 64
+  }
+}

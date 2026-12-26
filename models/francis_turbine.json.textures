@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "franny_4",
+        "2": "franny_3"
+      }
+    }
+  }
+}

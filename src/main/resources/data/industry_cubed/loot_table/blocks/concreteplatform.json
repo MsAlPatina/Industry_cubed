@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "industry_cubed:blocks/concreteplatform",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "industry_cubed:concreteplatform"
+        }
+      ]
+    }
+  ]
+}

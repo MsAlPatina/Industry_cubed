@@ -1,0 +1,10 @@
+{
+  "parent": "industry_cubed:custom/safety_fence_yellow",
+  "textures": {
+    "all": "industry_cubed:block/yellowfence",
+    "particle": "industry_cubed:block/yellowfence",
+    "2": "industry_cubed:block/yellowfence",
+    "3": "industry_cubed:block/bounding_box"
+  },
+  "render_type": "cutout"
+}

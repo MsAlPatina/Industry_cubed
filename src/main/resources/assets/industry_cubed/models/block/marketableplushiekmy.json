@@ -1,0 +1,9 @@
+{
+  "parent": "industry_cubed:custom/mystery_fixed",
+  "textures": {
+    "all": "industry_cubed:block/mystery",
+    "particle": "industry_cubed:block/mystery",
+    "2": "industry_cubed:block/kmy"
+  },
+  "render_type": "cutout"
+}

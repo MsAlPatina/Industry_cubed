@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "industry_cubed:block/cleanroom_floor"
+    },
+    "type=top": {
+      "model": "industry_cubed:block/cleanroom_floor_top"
+    },
+    "type=double": {
+      "model": "industry_cubed:block/cleanroom_floor_full"
+    }
+  }
+}

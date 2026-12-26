@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "facing=north,slope=1": {
+      "model": "industry_cubed:block/ramprail_0"
+    },
+    "facing=north,slope=2": {
+      "model": "industry_cubed:block/ramprail_1"
+    },
+    "facing=north,slope=3": {
+      "model": "industry_cubed:block/ramprail_2"
+    },
+    "facing=north,slope=4": {
+      "model": "industry_cubed:block/ramprail_3"
+    },
+    "facing=north,slope=5": {
+      "model": "industry_cubed:block/ramprail_4"
+    },
+    "facing=north,slope=6": {
+      "model": "industry_cubed:block/ramprail_5"
+    },
+    "facing=north,slope=7": {
+      "model": "industry_cubed:block/ramprail_6"
+    },
+    "facing=north,slope=8": {
+      "model": "industry_cubed:block/ramprail_7"
+    },
+    "facing=east,slope=1": {
+      "model": "industry_cubed:block/ramprail_0",
+      "y": 90
+    },
+    "facing=east,slope=2": {
+      "model": "industry_cubed:block/ramprail_1",
+      "y": 90
+    },
+    "facing=east,slope=3": {
+      "model": "industry_cubed:block/ramprail_2",
+      "y": 90
+    },
+    "facing=east,slope=4": {
+      "model": "industry_cubed:block/ramprail_3",
+      "y": 90
+    },
+    "facing=east,slope=5": {
+      "model": "industry_cubed:block/ramprail_4",
+      "y": 90
+    },
+    "facing=east,slope=6": {
+      "model": "industry_cubed:block/ramprail_5",
+      "y": 90
+    },
+    "facing=east,slope=7": {
+      "model": "industry_cubed:block/ramprail_6",
+      "y": 90
+    },
+    "facing=east,slope=8": {
+      "model": "industry_cubed:block/ramprail_7",
+      "y": 90
+    },
+    "facing=south,slope=1": {
+      "model": "industry_cubed:block/ramprail_0",
+      "y": 180
+    },
+    "facing=south,slope=2": {
+      "model": "industry_cubed:block/ramprail_1",
+      "y": 180
+    },
+    "facing=south,slope=3": {
+      "model": "industry_cubed:block/ramprail_2",
+      "y": 180
+    },
+    "facing=south,slope=4": {
+      "model": "industry_cubed:block/ramprail_3",
+      "y": 180
+    },
+    "facing=south,slope=5": {
+      "model": "industry_cubed:block/ramprail_4",
+      "y": 180
+    },
+    "facing=south,slope=6": {
+      "model": "industry_cubed:block/ramprail_5",
+      "y": 180
+    },
+    "facing=south,slope=7": {
+      "model": "industry_cubed:block/ramprail_6",
+      "y": 180
+    },
+    "facing=south,slope=8": {
+      "model": "industry_cubed:block/ramprail_7",
+      "y": 180
+    },
+    "facing=west,slope=1": {
+      "model": "industry_cubed:block/ramprail_0",
+      "y": 270
+    },
+    "facing=west,slope=2": {
+      "model": "industry_cubed:block/ramprail_1",
+      "y": 270
+    },
+    "facing=west,slope=3": {
+      "model": "industry_cubed:block/ramprail_2",
+      "y": 270
+    },
+    "facing=west,slope=4": {
+      "model": "industry_cubed:block/ramprail_3",
+      "y": 270
+    },
+    "facing=west,slope=5": {
+      "model": "industry_cubed:block/ramprail_4",
+      "y": 270
+    },
+    "facing=west,slope=6": {
+      "model": "industry_cubed:block/ramprail_5",
+      "y": 270
+    },
+    "facing=west,slope=7": {
+      "model": "industry_cubed:block/ramprail_6",
+      "y": 270
+    },
+    "facing=west,slope=8": {
+      "model": "industry_cubed:block/ramprail_7",
+      "y": 270
+    }
+  }
+}

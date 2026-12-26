@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "missing": "minecraft:chiseled_quartz_block_top"
+      }
+    }
+  }
+}
